@@ -1,0 +1,1451 @@
+{
+  "date": "2026-11-30",
+  "weather": {
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "condition": {
+      "zh": "晴（08:28 实况晴；今日白天晴、夜间晴）",
+      "en": "Sunny at 08:28; sunny by day, clear at night"
+    },
+    "icon": "sunny",
+    "temp": "0 ~ 15°C",
+    "feels": "体感 -1.8°C（08:28 实况 1.0°C）；今日体感约 -1.9~14.3°C",
+    "humidity": "67%",
+    "wind": {
+      "zh": "实况东北风 5.0 km/h，风力 1 级，阵风 5.0 km/h；今日北风，日最大阵风 44.4 km/h（阵风 6 级，约 16–18 时及 22–23 时前后），须防大风。",
+      "en": "Northeasterly 5.0 km/h now, force 1, gusts 5.0 km/h; northerly today with day-max gusts of 44.4 km/h (gust force 6, around 16–18 and again 22–23); strong-wind warning for travel."
+    },
+    "air": {
+      "zh": "08:00 中国 AQI 78（良），PM2.5 49、PM10 75，O3 4、NO2 50、SO2 3，主要污染物 PM2.5。未来几天仅有空气质量类别、暂无数值型 AQI/PM 分时预报：今日至周三为「良」，周四为「优」，周五为「良」，周六、周日为「优」。",
+      "en": "At 08:00, China AQI 78 (Moderate/良), PM2.5 49, PM10 75, O3 4, NO2 50, SO2 3, primary pollutant PM2.5. Later days only have an air-quality category, not numeric AQI/PM by time of day: today through Wednesday are Moderate/良, Thursday is Good/优, Friday is Moderate/良, and Saturday and Sunday are Good/优."
+    },
+    "sunrise": "07:15",
+    "sunset": "16:50",
+    "tip": {
+      "zh": "🏠 今日北京 08:28 实况为晴，气温 1.0°C、体感 -1.8°C，湿度 67%，东北风 5.0 km/h（风力 1 级），阵风 5.0 km/h，紫外线很弱（UV 2），能见度 7.8 km，无降水，无气象预警。今天预报白天晴、夜间晴，0~15°C（体感约 -1.9~14.3°C），降水概率 0%，日照 9.5 小时；日出 07:15，日落 16:50。逐时看，09–10 时约 2–4°C，阵风约 15–19 km/h（3 级）；11 时起阵风升至 4 级，午后 14–16 时最高约 14°C，阵风约 35–41 km/h（5–6 级）；17–18 时阵风达到日最大 44.4 km/h（6 级），夜间 22–23 时再次达到 40.7–44.4 km/h（6 级）。今日剩余时段无明显降水风险。（注：实况接口的文字等级「3-4级」与 5.0 km/h 的数值不符，这里按风速数值和风力 1 级折算为准；逐日平均风速除今日为 15.8 km/h 外，其后多日仍是 3.2 km/h，视为异常，不采用，大风以阵风判断。）数据来源：中国天气/华风爱科。\n💨 空气良：08:00 中国 AQI 78，PM2.5 49、PM10 75，O3 4、NO2 50、SO2 3，主要污染物 PM2.5。一般人群可正常户外活动。未来几天仅有空气质量类别（无数值型 AQI/PM 分时预报）：今日逐日类别为「良」，与当前实况一致；周二至周三为「良」，周四为「优」，周五为「良」，周六、周日为「优」。\n🏃 训练：今天周一是早健身日。实况风小（1 级），白天明显回暖到 15°C，无降水，空气良；但阵风会从上午 3 级一路加到午后傍晚 6 级（日最大 44.4 km/h，约 16–18 时及 22–23 时），出门往返尤其是下午必须防大风。若健身安排在较早时段，09–10 时阵风仍约 3 级，之后明显增强。周二（12/01）是冬季中午跑日，晴转多云，0~10°C，降水概率 2%，阵风 25.9 km/h（4 级），空气良，条件尚可但注意防风。周四（12/03）、周五（12/04）二选一跑：周四多云转阴，0~8°C，降水概率 0%，阵风 27.8 km/h（4 级），空气优；周五多云，0~8°C，降水概率 2%，阵风 16.7 km/h（3 级），同时也是早健身日。另外，7 天窗口内的周日（12/06）降水概率高达 78%（天气现象为阴，不写成已经下雨）；窗口之后的周一（12/07）早健身日预报雨雪，降水概率 70%，需提前改计划。12 月 9 日阵风可达 50.0 km/h（7 级）。\n📅 未来7天：\n• 周一 11/30：晴，0~15°C（明显回暖），北风，阵风 44.4 km/h（6 级，需提醒），降水 0%，空气良（08:00 实况 AQI 78）；早健身日，午后至晚间防风\n• 周二 12/01：晴转多云，0~10°C，阵风 25.9 km/h（4 级），降水 2%，空气良；冬季中午跑日，条件尚可但注意防风\n• 周三 12/02：多云，0~9°C，阵风 16.7 km/h（3 级），降水 5%，空气良\n• 周四 12/03：多云转阴，0~8°C，阵风 27.8 km/h（4 级），降水 0%，空气优；可选跑日\n• 周五 12/04：多云，0~8°C，阵风 16.7 km/h（3 级），降水 2%，空气良；早健身日，也是可选跑日\n• 周六 12/05：多云，0~4°C（最高仅 4°C，明显转凉），阵风 14.8 km/h（3 级），降水 12%，空气优；无训练安排，降水概率升高\n• 周日 12/06：阴，-2~5°C，阵风 24.1 km/h（4 级），降水 78%，空气优；无训练安排，降水概率高（天气为阴，不写成已下雨）",
+      "en": "🏠 Beijing at 08:28 is sunny, 1.0°C (feels like -1.8°C), humidity 67%, northeasterly 5.0 km/h (force 1), gusts 5.0 km/h, UV very weak (2), visibility 7.8 km, no precipitation and no weather warning. Today: sunny by day and clear at night, 0 to 15°C (feels like about -1.9 to 14.3°C), 0% precipitation, 9.5 hours of sun; sunrise 07:15, sunset 16:50. Hourly: about 2–4°C at 09–10, gusts about 15–19 km/h (force 3); gusts reach force 4 from 11, a high of about 14°C from 14–16 with gusts about 35–41 km/h (force 5–6); 17–18 sees the day-max 44.4 km/h (force 6), and 22–23 again 40.7–44.4 km/h (force 6). No meaningful precipitation risk for the rest of today. (Note: the live-observation text says “force 3–4”, which does not match 5.0 km/h; the numeric speed and force 1 are used. Daily mean wind is 15.8 km/h today, then 3.2 km/h on many later days, which is treated as anomalous and not used; strong wind is judged by gusts.) Source: China Weather / Huafeng Aike (中国天气/华风爱科).\n💨 Air is Moderate: at 08:00 China AQI 78, PM2.5 49, PM10 75, O3 4, NO2 50, SO2 3, primary pollutant PM2.5. Fine for outdoor activity for most people. Later days only have an air-quality category (no numeric AQI/PM by hour): today’s daily category is Moderate (良), matching the current reading; Tuesday through Wednesday are Moderate (良), Thursday Good (优), Friday Moderate (良), Saturday and Sunday Good (优).\n🏃 Training: today is a Monday morning-gym day. Wind is light now (force 1), the day warms clearly to 15°C, there is no precipitation, and the air is Moderate; but gusts build from force 3 in the morning to force 6 in the afternoon and evening (day-max 44.4 km/h, around 16–18 and again 22–23), so watch the wind on the way, especially later. If the gym session is early, gusts at 09–10 are still about force 3 and strengthen after that. Tuesday (12/01) is the winter midday run, sunny turning cloudy, 0 to 10°C, 2% precipitation, gusts 25.9 km/h (force 4), air Moderate — acceptable, but still watch the wind. For the Thursday (12/03) or Friday (12/04) run: Thursday is cloudy turning overcast, 0 to 8°C, 0% precipitation, gusts 27.8 km/h (force 4), air Good; Friday is cloudy, 0 to 8°C, 2% precipitation, gusts 16.7 km/h (force 3), and is also a morning-gym day. Inside the 7-day window, Sunday (12/06) has a 78% precipitation probability (the phenomenon is overcast, so this is not written as rain already falling). Just beyond the window, Monday (12/07) is a gym morning forecast as sleet/snow with 70% precipitation probability, so plans may need to change. December 9 may see gusts of 50.0 km/h (force 7).\n📅 Next 7 days:\n• Mon 11/30: sunny, 0 to 15°C (clearly warmer), northerly, gusts 44.4 km/h (force 6, flagged), 0% precipitation, air Moderate (08:00 AQI 78); morning-gym day, watch the wind from afternoon into evening\n• Tue 12/01: sunny turning cloudy, 0 to 10°C, gusts 25.9 km/h (force 4), 2% precipitation, air Moderate; winter midday run, acceptable but watch the wind\n• Wed 12/02: cloudy, 0 to 9°C, gusts 16.7 km/h (force 3), 5% precipitation, air Moderate\n• Thu 12/03: cloudy turning overcast, 0 to 8°C, gusts 27.8 km/h (force 4), 0% precipitation, air Good; optional run day\n• Fri 12/04: cloudy, 0 to 8°C, gusts 16.7 km/h (force 3), 2% precipitation, air Moderate; morning-gym day and an optional run day\n• Sat 12/05: cloudy, 0 to 4°C (high only 4°C, clearly cooler), gusts 14.8 km/h (force 3), 12% precipitation, air Good; no training, and the chance of precipitation rises\n• Sun 12/06: overcast, -2 to 5°C, gusts 24.1 km/h (force 4), 78% precipitation, air Good; no training, high precipitation probability (overcast, not written as rain already falling)"
+    }
+  },
+  "aiTech": {
+    "openingSummary": {
+      "zh": {
+        "greeting": "小熊早上好！",
+        "lead": "今天最大的产品消息：OpenClaw 昨日连发稳定版 v2026.11.11、v2026.11.12，今晨再发 v2026.12.1-beta.2。盯的 X 账号自昨日早报以来没有新帖。",
+        "important": {
+          "title": "重要消息",
+          "items": [
+            "OpenClaw 于 11 月 29 日 08:48、13:53（北京时间）先后发布稳定补丁 v2026.11.11、v2026.11.12，今晨 02:58 再发 v2026.12.1-beta.2。稳定版均为可靠性补丁；beta.2 包括邮件触发白名单、长对话压缩，以及 GPT-6.1 Terra 可直接使用。",
+            "今天周一是早健身日。白天晴、0~15°C、无降水，空气良（AQI 78）；午后至晚间阵风 6 级（44.4 km/h），往返须防风。",
+            "CursorBench 4.1 较昨日无更新：官方得分榜首仍是 Gemini 4 Neon Extra High（65.4%），性价比榜首仍是 Haiku 5.5 Low。",
+            "Hermes 稳定版仍是 v0.23.5；DeepSeek Harness 与 Codex 稳定版无新标签。"
+          ]
+        },
+        "sections": [
+          {
+            "title": "智能体与 Claude",
+            "body": "Anthropic 产品稿仍停在 11 月 9 日的 Fable 5.2 / Mythos 5.2，工程博客最新仍是 11 月 25 日 Messages API 迁到 Rust。OpenClaw 是今天的产品主线。"
+          },
+          {
+            "title": "模型与榜单",
+            "body": "CursorBench 4.1 的 53 个配置与昨日一致。官方得分前三仍是 Gemini 4 Neon Extra High、Neon High 和 Carbon High；性价比仍由 Haiku 5.5 Low 领跑。"
+          },
+          {
+            "title": "缺口与对照",
+            "body": "关注列表仍无 DeepSeek 一手 X。Cursor changelog 停在 11 月 6 日，Grok Bot changelog 停在 11 月 24 日 v1.3.0。港股 9:30 开市，小米引用周五收盘。"
+          }
+        ]
+      },
+      "en": {
+        "greeting": "Good morning!",
+        "lead": "The biggest product news today: OpenClaw published stable v2026.11.11 and v2026.11.12 yesterday, then followed with v2026.12.1-beta.2 this morning. None of the X accounts we track has posted since yesterday’s briefing.",
+        "important": {
+          "title": "Highlights",
+          "items": [
+            "OpenClaw published stable patches v2026.11.11 and v2026.11.12 at 08:48 and 13:53 Beijing time on November 29, then v2026.12.1-beta.2 at 02:58 this morning. Both stables are reliability patches; beta.2 includes an email-trigger allowlist, more reliable long-chat compaction, and GPT-6.1 Terra working without waiting for model discovery.",
+            "Today is a Monday morning-gym day. It is sunny, 0 to 15°C, with no precipitation and Moderate air (AQI 78); afternoon and evening gusts reach force 6 (44.4 km/h), so watch the wind on the way.",
+            "CursorBench 4.1 is unchanged versus yesterday: Gemini 4 Neon Extra High still leads on official score (65.4%) and Haiku 5.5 Low still leads on value.",
+            "Hermes Agent’s stable release remains v0.23.5; DeepSeek Harness and the Codex stable tag have no new releases versus yesterday."
+          ]
+        },
+        "sections": [
+          {
+            "title": "Agents and Claude",
+            "body": "Anthropic’s official product post is still Fable 5.2 / Mythos 5.2 from November 9, and the latest engineering article is still the November 25 Messages API migration to Rust. OpenClaw is today’s product lead."
+          },
+          {
+            "title": "Models and leaderboards",
+            "body": "All 53 CursorBench 4.1 configurations match yesterday. The official top three remain Gemini 4 Neon Extra High, Neon High and Carbon High; Haiku 5.5 Low still leads on value."
+          },
+          {
+            "title": "Gaps and context",
+            "body": "There is still no DeepSeek primary X account on the watchlist. The official Cursor changelog remains at November 6, and the Grok Bot changelog remains at v1.3.0 from November 24. The Hong Kong market opens at 9:30 today, so Xiaomi figures are Friday’s close."
+          }
+        ]
+      }
+    },
+    "xPosts": [],
+    "engBlogs": [
+      {
+        "title": {
+          "zh": "Lenny 播客：编码被解决之后，我们还做什么？",
+          "en": "Lenny’s Podcast: Coding is solved—now what do we do?"
+        },
+        "summary": {
+          "zh": "Simon Willison 11 月 29 日写下他第二次上 Lenny Rachitsky 播客的记录（节目录于 11 月 16 日）。对谈聚焦过去一年编码智能体普及后，软件工程还剩下什么。他提到，真正淡出的主要是把代码敲出来这件事，而判断该做什么、如何取舍，以及性能与安全，仍是工程师的责任。",
+          "en": "On November 29 Simon Willison wrote up his second appearance on Lenny Rachitsky’s podcast (recorded November 16). The conversation is about what remains of software engineering after a year of widespread coding-agent adoption. He argues that sitting down to type out the code is the part that is fading, while judging what to build, making trade-offs, and keeping systems performant and secure remain the engineer’s job."
+        },
+        "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "images": []
+      },
+      {
+        "title": {
+          "zh": "把 Messages API 迁到 Rust",
+          "en": "Migrating our Messages API to Rust"
+        },
+        "summary": {
+          "zh": "Anthropic 工程博客最新官方稿仍是 11 月 25 日这篇文章：他们把承载所有 Claude 请求的 Messages API 从 Python 迁到 Rust，并用旧服务做对照验证，由多组 Claude 智能体追查不一致。官方介绍的效果包括每请求 CPU 约降 70%、内存降幅超过 80%、首 token 约快 20%。这不是新产品发布。",
+          "en": "Anthropic’s latest official engineering post is still the November 25 article on migrating the Messages API, which carries every Claude request, from Python to Rust. They used the existing service as a verifier and had teams of Claude agents track down mismatches. Officially cited results include about 70% lower CPU per request, more than 80% lower memory, and about 20% faster time to first token. This is not a new product launch."
+        },
+        "link": "https://www.anthropic.com/research/migrating-api-to-rust",
+        "images": []
+      },
+      {
+        "title": {
+          "zh": "GPT-6 模型展现出内在的蛋白质设计能力",
+          "en": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+        },
+        "summary": {
+          "zh": "OpenAI 官网新闻最新科学稿仍是 11 月 24 日的蛋白质设计预印本：GPT-6 家族用推理设计新的蛋白质形状和序列，并与合作方 Onava 做了湿实验。这不是今日新稿，列在这里是因为它仍是 OpenAI 新闻页上最近的科学条目。",
+          "en": "The latest science item on OpenAI’s news page is still the November 24 preprint on protein-design capabilities in the GPT-6 family: the models design new shapes and sequences by reasoning and were tested in the lab with partner Onava. It is not a new post today; it is listed because it remains the most recent science item on that page."
+        },
+        "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+        "images": []
+      }
+    ],
+    "alphaxivTop3": [
+      {
+        "title": {
+          "zh": "Mixture-of-Loops Transformer（循环混合 Transformer）",
+          "en": "Mixture-of-Loops Transformer"
+        },
+        "summary": {
+          "zh": "今日首页第一篇，昨日也排第一。作者含 Lianghui Zhu、Shijie Wang、Xinggang Wang，首页现标注约 4,000 次浏览（昨日约 2,000）。循环语言模型可跨深度复用计算，这篇强调用一次遍历完成每个生成 token 的解码，延迟与标准 Transformer 相当。更细的预训练对比数字见论文摘要，这里不另补。",
+          "en": "First on today’s homepage, as it was yesterday. Authors include Lianghui Zhu, Shijie Wang and Xinggang Wang, with about 4,000 views now listed (about 2,000 yesterday). A looped language model can reuse computation across depth; the homepage blurb stresses that each generated token is still decoded in one traversal, matching a standard Transformer’s latency. Further pretraining comparisons are left to the paper abstract."
+        },
+        "link": "https://www.alphaxiv.org/abs/2611.34923",
+        "images": []
+      },
+      {
+        "title": {
+          "zh": "Agentic LongLive：用于长视频生成的异步智能体记忆",
+          "en": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation"
+        },
+        "summary": {
+          "zh": "今日首页第二篇，昨日排第三。作者含 Shaoteng Liu、Shuai Yang、Song Han 等。实时自回归视频生成很难在十几分钟的互动故事里保持人物、物体和场景一致；这篇把记忆智能体放在独立计算上，只读已出现的提示、不读已生成视频，异步维护状态以免卡住播放。首页浏览量标注约 3k。摘要依据首页介绍，未编造实验数字。",
+          "en": "Second on today’s homepage (third yesterday). Authors include Shaoteng Liu, Shuai Yang and Song Han. Real-time autoregressive video generators struggle to keep people, objects and places consistent across interactive stories lasting more than 14 minutes; this paper uses an asynchronous memory agent that reads only prompts revealed so far, never the generated video, so playback is not stalled. The homepage lists about 3k views. Based on the homepage blurb; experimental figures are not invented."
+        },
+        "link": "https://www.alphaxiv.org/abs/2611.34907",
+        "images": []
+      },
+      {
+        "title": {
+          "zh": "从零光锥出发的引力代数量子化",
+          "en": "An algebraic quantization of gravity from the null cone"
+        },
+        "summary": {
+          "zh": "今日首页第三篇，昨日排第二，仍是浏览量最高的一篇（现约 8,000 次，昨日约 7,000），作者 Venkatesa Chandrasekaran。首页介绍称，一种零边界量子化使有限耦合下的引力跃迁振幅保持有限，并能恢复黑洞熵和半经典爱因斯坦方程。与智能体关系不大，列入是因为首页热度仍然最高。摘要依据首页介绍。",
+          "en": "Third on today’s homepage (second yesterday) and still the most-viewed, now about 8,000 views (about 7,000 yesterday), by Venkatesa Chandrasekaran. The homepage blurb says a null-boundary quantization keeps gravitational transition amplitudes finite at finite coupling and recovers black-hole entropy and the semiclassical Einstein equations. It has little to do with agents; it is listed because it is still the most-viewed item on the homepage. Based on the homepage blurb."
+        },
+        "link": "https://www.alphaxiv.org/abs/2611.34924",
+        "images": []
+      }
+    ]
+  },
+  "aiProducts": {
+    "items": [
+      {
+        "name": "OpenClaw",
+        "tag": "update",
+        "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+        "summary": {
+          "zh": "相对昨日出现三个新标签。稳定功能版最新是 11 月 29 日 13:53（北京时间）的 v2026.11.12（89 个 PR、30 个直接提交、38 位贡献者），官方说明这是针对模型、更新、消息、记忆，以及原生应用、Web UI、自动化、插件和安全的可靠性补丁；同一天稍早 08:48 还发布了 v2026.11.11（100 个 PR、34 个直接提交、40 位贡献者），官方说明侧重更新、备份、Doctor 恢复、模型与消息，并修记忆、技能、应用、Web UI、插件和安全问题。今晨 02:58 的预发布 v2026.12.1-beta.2 写明：邮件触发需匹配白名单发件箱、过长工具结果改为保留末尾、长对话压缩修复、升级后保留自动化审批、制止失控的工具参数和重复输出，以及 GPT-6.1 Terra 无需等待模型发现即可使用。11 月 26 日的 v2026.10.34 仍为 Gateway 扩展稳定补丁线。",
+          "en": "Three new tags appeared versus yesterday. The latest stable feature release is v2026.11.12, published at 13:53 Beijing time on November 29 (89 PRs, 30 direct commits, 38 contributors); the official notes call it a reliability patch for models, updates, messaging and memory, plus native apps, the Web UI, automations, plugins and security. Earlier the same day, at 08:48, v2026.11.11 shipped (100 PRs, 34 direct commits, 40 contributors), focused on updates, backups, Doctor recovery, models and messaging, with further fixes in memory, skills, apps, the Web UI, plugins and security. Prerelease v2026.12.1-beta.2, published at 02:58 this morning, says email triggers must match an allowlisted sender mailbox, oversized tool results now keep the end rather than dropping it, long-chat compaction works more reliably, automation approvals survive upgrades, runaway tool arguments and repetitive output are stopped, and GPT-6.1 Terra works without waiting for model discovery. The November 26 v2026.10.34 line remains the Gateway extended-stable patch train."
+        },
+        "images": [
+          {
+            "src": "data/editions/2026-11-30/images/openclaw-2026.11.12.png",
+            "caption": {
+              "zh": "OpenClaw v2026.11.12 官方发行说明主视觉（来源：docs.openclaw.ai；已镜像入仓）",
+              "en": "Official artwork for the OpenClaw v2026.11.12 release notes (source: docs.openclaw.ai; mirrored in-repo)"
+            }
+          },
+          {
+            "src": "data/editions/2026-11-30/images/openclaw-2026.11.11.png",
+            "caption": {
+              "zh": "OpenClaw v2026.11.11 官方发行说明主视觉（来源：docs.openclaw.ai；已镜像入仓）",
+              "en": "Official artwork for the OpenClaw v2026.11.11 release notes (source: docs.openclaw.ai; mirrored in-repo)"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hermes Agent",
+        "tag": "update",
+        "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T161541Z-v0.23.5",
+        "summary": {
+          "zh": "稳定版仍是 11 月 28 日的 v0.23.5，较昨日没有新的稳定标签。预发布 canary 在 11 月 29 日 15:49 和 11 月 30 日 01:32（北京时间）各有一条，最新为 canary.20261129T161541Z-v0.23.5，发行说明只标注基于 v0.23.5 的 canary，没有单独的功能清单，故不编造。",
+          "en": "The stable release remains v0.23.5 from November 28; there is no new stable tag versus yesterday. New canaries were published at 15:49 on November 29 and 01:32 on November 30, Beijing time. The latest is canary.20261129T161541Z-v0.23.5; the notes only identify it as a canary on v0.23.5 and do not include a separate feature list, so none is invented here."
+        }
+      },
+      {
+        "name": "DeepSeek Harness",
+        "tag": "update",
+        "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+        "summary": {
+          "zh": "较昨日无新的发行标签。最新预发布仍是 11 月 28 日 20:36（北京时间）的 dsh-v0.2.3-alpha.3，说明中的新功能包括云端语音输入、朗读、Office 预览、IM 插件和连接器管理。",
+          "en": "No new release tag versus yesterday. The latest prerelease remains dsh-v0.2.3-alpha.3 from 20:36 Beijing time on November 28, whose notes include cloud speech input, read-aloud, an Office preview, an IM plugin, and connector management."
+        }
+      },
+      {
+        "name": "codex",
+        "tag": "update",
+        "link": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+        "summary": {
+          "zh": "较昨日无更新。稳定版仍是 11 月 24 日的 0.172.0；实验线仍是 11 月 28 日 00:56（北京时间）的 0.174.0-alpha.9，发行说明只有版本号，没有功能列表，故不编造。",
+          "en": "Unchanged versus yesterday. The stable release remains 0.172.0 from November 24; the experimental line remains 0.174.0-alpha.9 from 00:56 Beijing time on November 28. The notes contain only the version number and no feature list, so none is invented here."
+        }
+      },
+      {
+        "name": "Claude",
+        "tag": "update",
+        "link": "https://www.anthropic.com/news",
+        "summary": {
+          "zh": "Anthropic 官网新闻自 11 月 9 日的 Claude Fable 5.2 与 Mythos 5.2 之后没有新的产品稿。页面顶部的「November 30, 2026」是当日日期，不是新文章。工程博客最新仍是 11 月 25 日「Migrating our Messages API to Rust」。",
+          "en": "Anthropic’s official news page still has no product post newer than Claude Fable 5.2 and Mythos 5.2 from November 9. The “November 30, 2026” label at the top of the page is today’s date, not a new article. The latest engineering post remains “Migrating our Messages API to Rust” from November 25."
+        }
+      },
+      {
+        "name": "Cursor",
+        "tag": "update",
+        "link": "https://cursor.com/changelog",
+        "summary": {
+          "zh": "官方 changelog 最新仍是 11 月 6 日的「Voice Chat with Agents」（基于实时语音与智能体对话），此后无新条目。CursorBench 4.1 较昨日无更新。",
+          "en": "The official changelog’s latest entry is still “Voice Chat with Agents” from November 6 (realtime voice conversations with agents), with no newer item. CursorBench 4.1 is unchanged versus yesterday."
+        }
+      },
+      {
+        "name": "Grok Bot",
+        "tag": "update",
+        "link": "https://x.ai/changelog/bot",
+        "summary": {
+          "zh": "官方 changelog 的 Latest 仍为 11 月 24 日的 v1.3.0（「Smarter Slack Bots, restock alerts, org controls」），与昨日一致，没有更新的正式条目。",
+          "en": "The official changelog’s Latest remains v1.3.0 from November 24 (“Smarter Slack Bots, restock alerts, org controls”), unchanged versus yesterday, with no newer formal entry."
+        }
+      }
+    ]
+  },
+  "models": {
+    "cursorBench": {
+      "source": "https://cursor.com/cursorbench",
+      "asOf": "2026-11-30",
+      "version": "4.1",
+      "changeKind": "unchanged",
+      "changeSummary": {
+        "zh": "较昨日无更新",
+        "en": "Unchanged versus yesterday"
+      },
+      "summary": {
+        "zh": "CursorBench 4.1 较昨日无更新。按得分÷单任务成本，性价比最高的仍是 Haiku 5.5 Low（27.8% / $0.08，约 347.5 分/$），随后是 Haiku 5.5 Medium（34.2% / $0.17）和 Haiku 5.5 High（37.5% / $0.31）。在分数更高的区间，Gemini 4 Neon Medium 等配置仍有更好的性价比平衡；官方得分头部仍是 Gemini 4 Neon Extra High（65.4%），随后是 Gemini 4 Neon High（63.7%）和 Gemini 4 Carbon High（61.5%）。完整 53 个配置与昨日快照一致，分数不可与 CursorBench 4.0 直接对比。",
+        "en": "CursorBench 4.1 is unchanged versus yesterday. By score divided by cost per task, Haiku 5.5 Low still leads on value (27.8% / $0.08, about 347.5 points/$), followed by Haiku 5.5 Medium (34.2% / $0.17) and Haiku 5.5 High (37.5% / $0.31). In a higher-score band, configurations such as Gemini 4 Neon Medium still offer a better value balance; the official-score lead remains Gemini 4 Neon Extra High (65.4%), then Gemini 4 Neon High (63.7%) and Gemini 4 Carbon High (61.5%). All 53 configurations match yesterday's snapshot. Scores are not directly comparable with CursorBench 4.0."
+      },
+      "leaderboard": [
+        {
+          "rank": 1,
+          "officialRank": 49,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 347.5
+        },
+        {
+          "rank": 2,
+          "officialRank": 41,
+          "model": "Haiku 5.5 Medium",
+          "score": 34.2,
+          "cost": 0.17,
+          "tokens": 43441,
+          "steps": 41,
+          "value": 201.18
+        },
+        {
+          "rank": 3,
+          "officialRank": 37,
+          "model": "Haiku 5.5 High",
+          "score": 37.5,
+          "cost": 0.31,
+          "tokens": 77196,
+          "steps": 61,
+          "value": 120.97
+        },
+        {
+          "rank": 4,
+          "officialRank": 51,
+          "model": "Gemini 4 Hydrogen Low",
+          "score": 23.9,
+          "cost": 0.28,
+          "tokens": 10497,
+          "steps": 22,
+          "value": 85.36
+        },
+        {
+          "rank": 5,
+          "officialRank": 28,
+          "model": "Haiku 5.5 Extra High",
+          "score": 45.2,
+          "cost": 0.56,
+          "tokens": 149314,
+          "steps": 94,
+          "value": 80.71
+        },
+        {
+          "rank": 6,
+          "officialRank": 45,
+          "model": "Sonnet 5.5 Low",
+          "score": 31.8,
+          "cost": 0.44,
+          "tokens": 13798,
+          "steps": 21,
+          "value": 72.27
+        },
+        {
+          "rank": 7,
+          "officialRank": 40,
+          "model": "Sonnet 5.5 Medium",
+          "score": 34.3,
+          "cost": 0.63,
+          "tokens": 19144,
+          "steps": 26,
+          "value": 54.44
+        },
+        {
+          "rank": 8,
+          "officialRank": 23,
+          "model": "Haiku 5.5 Max",
+          "score": 48.4,
+          "cost": 1.14,
+          "tokens": 344890,
+          "steps": 166,
+          "value": 42.46
+        },
+        {
+          "rank": 9,
+          "officialRank": 25,
+          "model": "Gemini 4 Hydrogen Medium",
+          "score": 46.4,
+          "cost": 1.28,
+          "tokens": 43606,
+          "steps": 45,
+          "value": 36.25
+        },
+        {
+          "rank": 10,
+          "officialRank": 27,
+          "model": "Gemini 4 Neon Low",
+          "score": 45.5,
+          "cost": 1.26,
+          "tokens": 19580,
+          "steps": 26,
+          "value": 36.11
+        }
+      ],
+      "officialLeaderboard": [
+        {
+          "rank": 1,
+          "model": "Gemini 4 Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13
+        },
+        {
+          "rank": 2,
+          "model": "Gemini 4 Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74
+        },
+        {
+          "rank": 3,
+          "model": "Gemini 4 Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22
+        },
+        {
+          "rank": 4,
+          "model": "Gemini 4 Hydrogen Extra High",
+          "score": 61.4,
+          "cost": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "value": 7.59
+        },
+        {
+          "rank": 5,
+          "model": "Fable 5.2 Max",
+          "score": 61.3,
+          "cost": 48.11,
+          "tokens": 541003,
+          "steps": 295,
+          "value": 1.27
+        },
+        {
+          "rank": 6,
+          "model": "Gemini 4 Carbon Medium",
+          "score": 60.4,
+          "cost": 7.22,
+          "tokens": 103189,
+          "steps": 83,
+          "value": 8.37
+        },
+        {
+          "rank": 7,
+          "model": "Fable 5.2 Extra High",
+          "score": 58.8,
+          "cost": 17.84,
+          "tokens": 194918,
+          "steps": 122,
+          "value": 3.3
+        },
+        {
+          "rank": 8,
+          "model": "Opus 5.5 Max",
+          "score": 58.1,
+          "cost": 11.88,
+          "tokens": 213070,
+          "steps": 144,
+          "value": 4.89
+        },
+        {
+          "rank": 9,
+          "model": "Gemini 4 Neon Medium",
+          "score": 57.7,
+          "cost": 3.07,
+          "tokens": 47059,
+          "steps": 41,
+          "value": 18.79
+        },
+        {
+          "rank": 10,
+          "model": "Gemini 4 Hydrogen High",
+          "score": 57.3,
+          "cost": 4.57,
+          "tokens": 113807,
+          "steps": 77,
+          "value": 12.54
+        }
+      ],
+      "snapshot": [
+        {
+          "rank": 1,
+          "officialRank": 1,
+          "model": "Gemini 4 Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13
+        },
+        {
+          "rank": 2,
+          "officialRank": 2,
+          "model": "Gemini 4 Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74
+        },
+        {
+          "rank": 3,
+          "officialRank": 3,
+          "model": "Gemini 4 Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22
+        },
+        {
+          "rank": 4,
+          "officialRank": 4,
+          "model": "Gemini 4 Hydrogen Extra High",
+          "score": 61.4,
+          "cost": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "value": 7.59
+        },
+        {
+          "rank": 5,
+          "officialRank": 5,
+          "model": "Fable 5.2 Max",
+          "score": 61.3,
+          "cost": 48.11,
+          "tokens": 541003,
+          "steps": 295,
+          "value": 1.27
+        },
+        {
+          "rank": 6,
+          "officialRank": 6,
+          "model": "Gemini 4 Carbon Medium",
+          "score": 60.4,
+          "cost": 7.22,
+          "tokens": 103189,
+          "steps": 83,
+          "value": 8.37
+        },
+        {
+          "rank": 7,
+          "officialRank": 7,
+          "model": "Fable 5.2 Extra High",
+          "score": 58.8,
+          "cost": 17.84,
+          "tokens": 194918,
+          "steps": 122,
+          "value": 3.3
+        },
+        {
+          "rank": 8,
+          "officialRank": 8,
+          "model": "Opus 5.5 Max",
+          "score": 58.1,
+          "cost": 11.88,
+          "tokens": 213070,
+          "steps": 144,
+          "value": 4.89
+        },
+        {
+          "rank": 9,
+          "officialRank": 9,
+          "model": "Gemini 4 Neon Medium",
+          "score": 57.7,
+          "cost": 3.07,
+          "tokens": 47059,
+          "steps": 41,
+          "value": 18.79
+        },
+        {
+          "rank": 10,
+          "officialRank": 10,
+          "model": "Gemini 4 Hydrogen High",
+          "score": 57.3,
+          "cost": 4.57,
+          "tokens": 113807,
+          "steps": 77,
+          "value": 12.54
+        },
+        {
+          "rank": 11,
+          "officialRank": 11,
+          "model": "Opus 5.5 Extra High",
+          "score": 56.7,
+          "cost": 6.54,
+          "tokens": 104901,
+          "steps": 95,
+          "value": 8.67
+        },
+        {
+          "rank": 12,
+          "officialRank": 12,
+          "model": "Fable 5.2 High",
+          "score": 56.5,
+          "cost": 10.51,
+          "tokens": 108213,
+          "steps": 77,
+          "value": 5.38
+        },
+        {
+          "rank": 13,
+          "officialRank": 13,
+          "model": "Gemini 4 Argon High",
+          "score": 56.5,
+          "cost": 9.14,
+          "tokens": 135038,
+          "steps": 118,
+          "value": 6.18
+        },
+        {
+          "rank": 14,
+          "officialRank": 14,
+          "model": "Gemini 4 Argon Medium",
+          "score": 55.8,
+          "cost": 7.64,
+          "tokens": 128231,
+          "steps": 101,
+          "value": 7.3
+        },
+        {
+          "rank": 15,
+          "officialRank": 15,
+          "model": "Gemini 4 Carbon Low",
+          "score": 55.0,
+          "cost": 8.64,
+          "tokens": 48526,
+          "steps": 127,
+          "value": 6.37
+        },
+        {
+          "rank": 16,
+          "officialRank": 16,
+          "model": "Opus 5.5 High",
+          "score": 54.5,
+          "cost": 3.87,
+          "tokens": 56162,
+          "steps": 64,
+          "value": 14.08
+        },
+        {
+          "rank": 17,
+          "officialRank": 17,
+          "model": "Sonnet 5.5 Max",
+          "score": 54.4,
+          "cost": 8.63,
+          "tokens": 342273,
+          "steps": 199,
+          "value": 6.3
+        },
+        {
+          "rank": 18,
+          "officialRank": 18,
+          "model": "Fable 5.2 Medium",
+          "score": 54.2,
+          "cost": 5.01,
+          "tokens": 47678,
+          "steps": 40,
+          "value": 10.82
+        },
+        {
+          "rank": 19,
+          "officialRank": 19,
+          "model": "Fable 5.2 Low",
+          "score": 53.4,
+          "cost": 4.26,
+          "tokens": 40384,
+          "steps": 34,
+          "value": 12.54
+        },
+        {
+          "rank": 20,
+          "officialRank": 20,
+          "model": "Opus 5.5 Medium",
+          "score": 50.0,
+          "cost": 2.85,
+          "tokens": 39736,
+          "steps": 52,
+          "value": 17.54
+        },
+        {
+          "rank": 21,
+          "officialRank": 21,
+          "model": "Sonnet 5.5 Extra High",
+          "score": 49.9,
+          "cost": 3.13,
+          "tokens": 112299,
+          "steps": 87,
+          "value": 15.94
+        },
+        {
+          "rank": 22,
+          "officialRank": 22,
+          "model": "Grok 4.7 Extra High",
+          "score": 48.6,
+          "cost": 10.19,
+          "tokens": 90268,
+          "steps": 110,
+          "value": 4.77
+        },
+        {
+          "rank": 23,
+          "officialRank": 23,
+          "model": "Haiku 5.5 Max",
+          "score": 48.4,
+          "cost": 1.14,
+          "tokens": 344890,
+          "steps": 166,
+          "value": 42.46
+        },
+        {
+          "rank": 24,
+          "officialRank": 24,
+          "model": "Gemini 4 Argon Low",
+          "score": 47.9,
+          "cost": 7.96,
+          "tokens": 40541,
+          "steps": 121,
+          "value": 6.02
+        },
+        {
+          "rank": 25,
+          "officialRank": 25,
+          "model": "Gemini 4 Hydrogen Medium",
+          "score": 46.4,
+          "cost": 1.28,
+          "tokens": 43606,
+          "steps": 45,
+          "value": 36.25
+        },
+        {
+          "rank": 26,
+          "officialRank": 26,
+          "model": "Grok 4.7 High",
+          "score": 46.0,
+          "cost": 6.88,
+          "tokens": 65850,
+          "steps": 84,
+          "value": 6.69
+        },
+        {
+          "rank": 27,
+          "officialRank": 27,
+          "model": "Gemini 4 Neon Low",
+          "score": 45.5,
+          "cost": 1.26,
+          "tokens": 19580,
+          "steps": 26,
+          "value": 36.11
+        },
+        {
+          "rank": 28,
+          "officialRank": 28,
+          "model": "Haiku 5.5 Extra High",
+          "score": 45.2,
+          "cost": 0.56,
+          "tokens": 149314,
+          "steps": 94,
+          "value": 80.71
+        },
+        {
+          "rank": 29,
+          "officialRank": 29,
+          "model": "Grok 4.6 Extra High",
+          "score": 44.3,
+          "cost": 5.26,
+          "tokens": 58554,
+          "steps": 62,
+          "value": 8.42
+        },
+        {
+          "rank": 30,
+          "officialRank": 30,
+          "model": "Sonnet 5.5 High",
+          "score": 43.8,
+          "cost": 1.41,
+          "tokens": 43088,
+          "steps": 48,
+          "value": 31.06
+        },
+        {
+          "rank": 31,
+          "officialRank": 31,
+          "model": "Opus 5.5 Low",
+          "score": 42.7,
+          "cost": 1.43,
+          "tokens": 19497,
+          "steps": 32,
+          "value": 29.86
+        },
+        {
+          "rank": 32,
+          "officialRank": 32,
+          "model": "Grok 4.7 Medium",
+          "score": 42.5,
+          "cost": 5.52,
+          "tokens": 41173,
+          "steps": 70,
+          "value": 7.7
+        },
+        {
+          "rank": 33,
+          "officialRank": 33,
+          "model": "Muse Spark 1.3 Max",
+          "score": 41.9,
+          "cost": 2.89,
+          "tokens": 56572,
+          "steps": 113,
+          "value": 14.5
+        },
+        {
+          "rank": 34,
+          "officialRank": 34,
+          "model": "Grok 4.6 High",
+          "score": 41.3,
+          "cost": 4.28,
+          "tokens": 46330,
+          "steps": 52,
+          "value": 9.65
+        },
+        {
+          "rank": 35,
+          "officialRank": 35,
+          "model": "GPT-5.6 Sol Max",
+          "score": 40.9,
+          "cost": 7.6,
+          "tokens": 40466,
+          "steps": 100,
+          "value": 5.38
+        },
+        {
+          "rank": 36,
+          "officialRank": 36,
+          "model": "Grok 4.6 Medium",
+          "score": 38.9,
+          "cost": 2.59,
+          "tokens": 26374,
+          "steps": 40,
+          "value": 15.02
+        },
+        {
+          "rank": 37,
+          "officialRank": 37,
+          "model": "Haiku 5.5 High",
+          "score": 37.5,
+          "cost": 0.31,
+          "tokens": 77196,
+          "steps": 61,
+          "value": 120.97
+        },
+        {
+          "rank": 38,
+          "officialRank": 38,
+          "model": "GPT-5.6 Sol Extra High",
+          "score": 37.4,
+          "cost": 4.32,
+          "tokens": 23921,
+          "steps": 58,
+          "value": 8.66
+        },
+        {
+          "rank": 39,
+          "officialRank": 39,
+          "model": "Muse Spark 1.3 Extra High",
+          "score": 34.6,
+          "cost": 2.33,
+          "tokens": 47142,
+          "steps": 96,
+          "value": 14.85
+        },
+        {
+          "rank": 40,
+          "officialRank": 40,
+          "model": "Sonnet 5.5 Medium",
+          "score": 34.3,
+          "cost": 0.63,
+          "tokens": 19144,
+          "steps": 26,
+          "value": 54.44
+        },
+        {
+          "rank": 41,
+          "officialRank": 41,
+          "model": "Haiku 5.5 Medium",
+          "score": 34.2,
+          "cost": 0.17,
+          "tokens": 43441,
+          "steps": 41,
+          "value": 201.18
+        },
+        {
+          "rank": 42,
+          "officialRank": 42,
+          "model": "GPT-5.6 Sol High",
+          "score": 33.2,
+          "cost": 3.0,
+          "tokens": 16319,
+          "steps": 44,
+          "value": 11.07
+        },
+        {
+          "rank": 43,
+          "officialRank": 43,
+          "model": "Grok 4.6 Low",
+          "score": 33.1,
+          "cost": 1.76,
+          "tokens": 16863,
+          "steps": 33,
+          "value": 18.81
+        },
+        {
+          "rank": 44,
+          "officialRank": 44,
+          "model": "Muse Spark 1.3 High",
+          "score": 32.1,
+          "cost": 1.97,
+          "tokens": 36562,
+          "steps": 85,
+          "value": 16.29
+        },
+        {
+          "rank": 45,
+          "officialRank": 45,
+          "model": "Sonnet 5.5 Low",
+          "score": 31.8,
+          "cost": 0.44,
+          "tokens": 13798,
+          "steps": 21,
+          "value": 72.27
+        },
+        {
+          "rank": 46,
+          "officialRank": 46,
+          "model": "Grok 4.7 Low",
+          "score": 31.5,
+          "cost": 2.73,
+          "tokens": 14493,
+          "steps": 42,
+          "value": 11.54
+        },
+        {
+          "rank": 47,
+          "officialRank": 47,
+          "model": "Muse Spark 1.3 Medium",
+          "score": 31.3,
+          "cost": 1.75,
+          "tokens": 32034,
+          "steps": 77,
+          "value": 17.89
+        },
+        {
+          "rank": 48,
+          "officialRank": 48,
+          "model": "GPT-5.6 Sol Medium",
+          "score": 28.7,
+          "cost": 1.97,
+          "tokens": 10554,
+          "steps": 34,
+          "value": 14.57
+        },
+        {
+          "rank": 49,
+          "officialRank": 49,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 347.5
+        },
+        {
+          "rank": 50,
+          "officialRank": 50,
+          "model": "Muse Spark 1.3 Low",
+          "score": 27.5,
+          "cost": 1.13,
+          "tokens": 20673,
+          "steps": 58,
+          "value": 24.34
+        },
+        {
+          "rank": 51,
+          "officialRank": 51,
+          "model": "Gemini 4 Hydrogen Low",
+          "score": 23.9,
+          "cost": 0.28,
+          "tokens": 10497,
+          "steps": 22,
+          "value": 85.36
+        },
+        {
+          "rank": 52,
+          "officialRank": 52,
+          "model": "GPT-5.6 Sol Low",
+          "score": 23.0,
+          "cost": 0.98,
+          "tokens": 5206,
+          "steps": 22,
+          "value": 23.47
+        },
+        {
+          "rank": 53,
+          "officialRank": 53,
+          "model": "Muse Spark 1.3 Minimal",
+          "score": 21.3,
+          "cost": 0.69,
+          "tokens": 12789,
+          "steps": 42,
+          "value": 30.87
+        }
+      ]
+    }
+  },
+  "finance": {
+    "stock": {
+      "name": {
+        "zh": "小米集团-W",
+        "en": "Xiaomi Group"
+      },
+      "symbol": "01810.HK",
+      "currency": "HKD",
+      "price": 27.8,
+      "change": 1.2,
+      "changePercent": 4.51,
+      "prevClose": 26.6,
+      "open": 26.3,
+      "high": 27.84,
+      "low": 26.24,
+      "volume": "约 1.820 亿股",
+      "amount": "约 49.75 亿港元",
+      "spark": [
+        25.68,
+        26.48,
+        28.1,
+        28.6,
+        28.76,
+        31.3,
+        30.38,
+        30.1,
+        30.6,
+        30.1,
+        29.98,
+        28.86,
+        29.08,
+        29.7,
+        29.66,
+        28.52,
+        27.64,
+        27.52,
+        26.5,
+        26.56,
+        26.6,
+        27.8
+      ],
+      "summary": {
+        "zh": "今天周一，采集时港股尚未开市（9:30 开盘），下面是周五（11 月 27 日）收盘数据：小米集团-W（01810.HK）收报 27.800 港元，较前收 26.600 上涨 1.200（+4.51%），成交约 1.820 亿股、约 49.75 亿港元；日内 26.24–27.84，开盘 26.30，收盘接近全天最高。周五小幅低开并探到 26.24，收盘靠近全天最高；成交约 1.820 亿股，高于周四的约 1.270 亿股，低于周三的约 2.471 亿股（周二约 2.328 亿股）。日 K 在周五没有标注新的回购；最近一条回购标注仍是 11 月 24 日（周二）188.80 万股，均价 26.444 港元。数据源：腾讯港股行情（时间戳 2026/11/27 16:09:01）及日 K。",
+        "en": "Monday: the Hong Kong market had not yet opened at collection time (it opens at 9:30), so these are Friday (November 27) closing figures. Xiaomi Group-W (01810.HK) closed at HK$27.800, up 1.200 (+4.51%) from the previous close of 26.600, on about 182.0M shares and about HK$4.975 billion; the day range was 26.24–27.84, opening at 26.30 and closing near the high. Friday opened slightly lower and dipped to 26.24 but closed near the high; volume of about 182.0M shares was above Thursday’s about 127.0M but below Wednesday’s about 247.1M (Tuesday about 232.8M). The daily bar carries no new buyback note for Friday; the latest buyback annotation is still Tuesday, November 24: 1.888 million shares at an average HK$26.444. Source: Tencent HK quote (timestamp 2026/11/27 16:09:01) and daily bars."
+      },
+      "highlights": [
+        {
+          "zh": "周一开盘前引用周五收盘 27.80 港元，上涨 4.51%（+1.20）；港股 9:30 开市。",
+          "en": "Before Monday’s open, Friday’s close of HK$27.80, up 4.51% (+1.20), is used; the Hong Kong market opens at 9:30."
+        },
+        {
+          "zh": "周五日内 26.24–27.84，小幅低开，收盘靠近全天最高；成交约 1.820 亿股、约 49.75 亿港元。",
+          "en": "Friday’s range was 26.24–27.84; it opened slightly lower and closed near the high, on about 182.0M shares and about HK$4.975 billion."
+        },
+        {
+          "zh": "周五日 K 无新回购标注；最近一条仍是 11 月 24 日回购 188.80 万股，均价 26.444 港元。",
+          "en": "No new buyback note on Friday’s bar; the latest is still November 24: 1.888 million shares at an average HK$26.444."
+        }
+      ]
+    }
+  },
+  "parenting": {
+    "source": "https://www.newsmth.net/nForum/board/ChildEducation",
+    "sourceName": {
+      "zh": "水木社区·儿童教育",
+      "en": "NewSMTH Child Education board"
+    },
+    "asOf": "2026-11-30",
+    "board": "ChildEducation",
+    "summary": {
+      "zh": "今日采集到儿童教育版当前第一页主题（已去掉置顶讨论指南、发文权限公告、原帖已删除，以及几乎无讨论的短资源帖）。今早仍有新回复的包括「原来教育的失败，才是人生最大的失败」「面对熊家长……」以及「英语1年记录一下」（现 161 层）。11 月 29 日新发或仍有跟帖的还有「chouachou的帖子很多地方确实可疑」「初中英语怎么系统学习语法」，以及「时间和事情该怎么安排」（92 层）、「英语学习要磨刀不误砍柴工」（168 层）等。跟帖最多的长帖仍是「今天开家长会了」（371 层）。网页正文需要验证码才能打开，摘要只根据标题、回复数和回复时间撰写，未编造讨论细节。",
+      "en": "Today’s collection covers the current first page of the Child Education board, after dropping the pinned guide, a posting-permission notice, a thread whose original post was deleted, and nearly undiscussed short resource posts. Threads that still drew replies this morning include “educational failure,” a school-conflict thread, and the one-year English log (now 161 replies). Threads that were new or still active on November 29 include questions about one user’s posts, junior-high English grammar, arranging time and tasks (92 replies), and a long English-study thread (168 replies). The most-replied thread on the page is still the parent-teacher meeting post (371 replies). Thread bodies require a verification code, so summaries use only titles, reply counts and reply times, without inventing discussion details."
+    },
+    "posts": [
+      {
+        "title": {
+          "zh": "原来教育的失败，才是人生最大的失败",
+          "en": "The failure of education is life’s greatest failure"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2595473",
+        "author": "jianpeng",
+        "postedAt": "2026-11-06",
+        "lastReplyAt": "2026-11-30",
+        "replies": 11,
+        "summary": {
+          "zh": "楼主从教育失败谈人生。帖子于 11 月 6 日发出，现有 11 层跟帖，最新回复在今早。因未打开正文（需验证码），摘要只根据标题和回复数据撰写，不编造讨论细节。",
+          "en": "The original poster reflects on educational failure as a life failure. Posted November 6, it now has 11 replies, the latest this morning. The body was not opened (a verification code is required), so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "面对熊家长，不敢为老师学校发声支持的其他家长，活该你孩子不",
+          "en": "When other parents stay silent in a school conflict, their own children may also lose out"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2600081",
+        "author": "langmanyixia",
+        "postedAt": "2026-11-29",
+        "lastReplyAt": "2026-11-30",
+        "replies": 6,
+        "summary": {
+          "zh": "楼主谈论校园冲突中，其他家长是否愿意为老师和学校发声。帖子于 11 月 29 日发出，现有 6 层跟帖，最新回复在今早。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster discusses whether other parents will speak up for teachers and the school in a conflict. Posted November 29, it now has 6 replies, the latest this morning. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "英语1年记录一下",
+          "en": "A one-year English-learning log"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2597673",
+        "author": "chouachou",
+        "postedAt": "2026-11-16",
+        "lastReplyAt": "2026-11-30",
+        "replies": 161,
+        "summary": {
+          "zh": "楼主记录孩子一年英语学习。帖子于 11 月 16 日发出，现有 161 层跟帖，最新回复在今早，讨论仍在继续。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster keeps a one-year log of a child’s English study. Posted November 16, it now has 161 replies, the latest this morning. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "三年级英语一周两次课",
+          "en": "Twice-weekly English class in grade three"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599003",
+        "author": "jasminoides",
+        "postedAt": "2026-11-23",
+        "lastReplyAt": "2026-11-29",
+        "replies": 39,
+        "summary": {
+          "zh": "楼主讨论三年级英语一周两次课的安排。帖子于 11 月 23 日发出，现有 39 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster discusses a twice-weekly English class in grade three. Posted November 23, it now has 39 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "chouachou的帖子很多地方确实可疑",
+          "en": "Questions about the credibility of one board user’s posts"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2600103",
+        "author": "gzfq",
+        "postedAt": "2026-11-29",
+        "lastReplyAt": "2026-11-29",
+        "replies": 23,
+        "summary": {
+          "zh": "楼主对版内一位用户的发帖提出质疑。帖子于 11 月 29 日发出，现有 23 层跟帖。因未打开正文，摘要只根据标题和回复数据撰写，不对其内容作评判。",
+          "en": "The original poster questions the credibility of another user’s posts on the board. Posted November 29, it already has 23 replies. The body was not opened, so this summary uses only the title and reply data and does not judge the claims."
+        }
+      },
+      {
+        "title": {
+          "zh": "初中英语怎么系统学习语法",
+          "en": "How to systematically learn junior-high English grammar"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2600053",
+        "author": "friday123",
+        "postedAt": "2026-11-29",
+        "lastReplyAt": "2026-11-29",
+        "replies": 5,
+        "summary": {
+          "zh": "楼主询问初中英语语法该如何系统学习。帖子于 11 月 29 日发出，现有 5 层跟帖。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks how to study junior-high English grammar systematically. Posted November 29, it has 5 replies. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "求助：普校普娃该不该备战1+3这种美术招生？",
+          "en": "Should an ordinary-school child prepare for a 1+3 art-admission track?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599022",
+        "author": "manman111",
+        "postedAt": "2026-11-23",
+        "lastReplyAt": "2026-11-29",
+        "replies": 25,
+        "summary": {
+          "zh": "楼主就普通学校学生是否应备战「1+3」美术招生向版内求助。帖子于 11 月 23 日发出，现有 25 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks whether a child in an ordinary school should prepare for a 1+3 art-admission track. Posted November 23, it now has 25 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "英语学习要磨刀不误砍柴工",
+          "en": "English study: sharpen the knife before chopping wood"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2596100",
+        "author": "jinshuo20",
+        "postedAt": "2026-11-11",
+        "lastReplyAt": "2026-11-29",
+        "replies": 168,
+        "summary": {
+          "zh": "楼主讨论英语学习应先打好基础。帖子于 11 月 11 日发出，现有 168 层跟帖，最新回复在 11 月 29 日，是版内仍很活跃的长帖。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster argues that English study should start with a solid foundation. Posted November 11, it now has 168 replies, the latest on November 29, and remains one of the more active long threads. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "今天孩子听《哪吒脑海》的广播剧",
+          "en": "The child listened to a Nezha radio drama today"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599914",
+        "author": "coolsailor",
+        "postedAt": "2026-11-27",
+        "lastReplyAt": "2026-11-29",
+        "replies": 5,
+        "summary": {
+          "zh": "楼主分享孩子收听哪吒相关广播剧的情况。帖子于 11 月 27 日发出，现有 5 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster shares that a child listened to a Nezha radio drama. Posted November 27, it has 5 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "家有学渣一枚，何去何从",
+          "en": "A struggling student at home: what next?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2593087",
+        "author": "afatcat",
+        "postedAt": "2026-10-22",
+        "lastReplyAt": "2026-11-29",
+        "replies": 50,
+        "summary": {
+          "zh": "楼主为学习困难的孩子求问出路。帖子于 10 月 22 日发出，现有 50 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks what to do for a child who is struggling at school. Posted October 22, it now has 50 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "养孩子的核心是从小对孩子进行思想教育",
+          "en": "The core of raising a child is early character education"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2596836",
+        "author": "springnier",
+        "postedAt": "2026-11-14",
+        "lastReplyAt": "2026-11-29",
+        "replies": 17,
+        "summary": {
+          "zh": "楼主强调从小进行思想教育。帖子于 11 月 14 日发出，现有 17 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster emphasizes character education from an early age. Posted November 14, it has 17 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "为啥课间都不让出教室呢？有啥办法没有",
+          "en": "Why aren’t children allowed out of the classroom at break, and what can be done?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599251",
+        "author": "chouachou",
+        "postedAt": "2026-11-24",
+        "lastReplyAt": "2026-11-29",
+        "replies": 22,
+        "summary": {
+          "zh": "楼主询问课间不让出教室的原因和应对办法。帖子于 11 月 24 日发出，现有 22 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks why children are kept in the classroom at break and what can be done. Posted November 24, it now has 22 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "时间和事情该怎么安排，求助高手",
+          "en": "How should time and tasks be arranged? Asking for advice"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599314",
+        "author": "climaxhell",
+        "postedAt": "2026-11-24",
+        "lastReplyAt": "2026-11-29",
+        "replies": 92,
+        "summary": {
+          "zh": "楼主就时间和事情该如何安排向版内求助。帖子于 11 月 24 日发出，现有 92 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写，不编造讨论细节。",
+          "en": "The original poster asks the board for advice on arranging time and tasks. Posted November 24, it now has 92 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data, without inventing discussion details."
+        }
+      },
+      {
+        "title": {
+          "zh": "听说现在东城也很卷了？不佛系了？",
+          "en": "Is Dongcheng now more competitive too?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2595887",
+        "author": "gongkun",
+        "postedAt": "2026-11-10",
+        "lastReplyAt": "2026-11-29",
+        "replies": 21,
+        "summary": {
+          "zh": "楼主询问东城是否也变得更卷。帖子于 11 月 10 日发出，现有 21 层跟帖，最新回复在 11 月 29 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks whether Dongcheng has also become more competitive. Posted November 10, it now has 21 replies, the latest on November 29. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "干脆小学全改为体育课",
+          "en": "What if primary school were turned entirely into PE"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2598920",
+        "author": "o00000000",
+        "postedAt": "2026-11-22",
+        "lastReplyAt": "2026-11-28",
+        "replies": 132,
+        "summary": {
+          "zh": "楼主提出小学课程安排的尖锐想法，引发长时间讨论。帖子于 11 月 22 日发出，现有 132 层跟帖，最新回复在 11 月 28 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster makes a pointed suggestion about primary-school scheduling, which has drawn a long discussion. Posted November 22, it now has 132 replies, the latest on November 28. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "我现在再回想我小时候的经历觉得读书就是天赋问题",
+          "en": "Looking back, academic success seems a matter of talent"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599726",
+        "author": "Tongyanghao",
+        "postedAt": "2026-11-26",
+        "lastReplyAt": "2026-11-28",
+        "replies": 110,
+        "summary": {
+          "zh": "楼主由自己的成长经历谈到读书是否主要取决于天赋。帖子于 11 月 26 日发出，现有 110 层跟帖，最新回复在 11 月 28 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster, looking back on childhood, asks whether academic success is mainly a matter of talent. Posted November 26, it now has 110 replies, the latest on November 28. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "也谈小奥方程之争",
+          "en": "Another take on the contest-math equation debate"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2530544",
+        "author": "ld2020",
+        "postedAt": "2025-10-10",
+        "lastReplyAt": "2026-11-27",
+        "replies": 96,
+        "summary": {
+          "zh": "这是关于小学奥数方程教学争议的长帖，2025 年 10 月发出，现有 96 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "A long thread on the debate over contest-math equations in primary school, posted in October 2025, now with 96 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "记得自己小的时候",
+          "en": "Remembering one’s own childhood"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599210",
+        "author": "o00000000",
+        "postedAt": "2026-11-24",
+        "lastReplyAt": "2026-11-27",
+        "replies": 33,
+        "summary": {
+          "zh": "楼主回忆自己小时候的经历。帖子于 11 月 24 日发出，现有 33 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster looks back on childhood. Posted November 24, it has 33 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "两个孩子，一学期四次家长会，就不能线上嘛",
+          "en": "Two children and four parent-teacher meetings a term: could some be online?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599679",
+        "author": "luqian035",
+        "postedAt": "2026-11-26",
+        "lastReplyAt": "2026-11-27",
+        "replies": 17,
+        "summary": {
+          "zh": "楼主抱怨一学期多次家长会，并询问能否改线上。帖子于 11 月 26 日发出，现有 17 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster complains about having several parent-teacher meetings in one term and asks whether some could be held online. Posted November 26, it has 17 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "感觉孩子的自控力很强",
+          "en": "The child seems to have strong self-control"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2595678",
+        "author": "aikuihua",
+        "postedAt": "2026-11-09",
+        "lastReplyAt": "2026-11-27",
+        "replies": 15,
+        "summary": {
+          "zh": "楼主分享孩子自控力较强的观察。帖子于 11 月 9 日发出，现有 15 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster shares the observation that a child has strong self-control. Posted November 9, it has 15 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "一次严厉管教之后的讨论",
+          "en": "A discussion after a harsh disciplinary incident"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2599535",
+        "author": "rswilp",
+        "postedAt": "2026-11-25",
+        "lastReplyAt": "2026-11-27",
+        "replies": 39,
+        "summary": {
+          "zh": "楼主分享一次严厉管教孩子之后的情况，版内跟帖讨论管教方式。帖子于 11 月 25 日发出，现有 39 层跟帖，最新回复在 11 月 27 日。公开页作中性改写，不复述冲突细节。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster describes a harsh disciplinary incident and the board discusses approaches to discipline. Posted November 25, it has 39 replies, the latest on November 27. The public title and summary are neutrally rewritten and do not repeat the incident in detail. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "今天开家长会了",
+          "en": "There was a parent-teacher meeting today"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2596804",
+        "author": "jianpeng",
+        "postedAt": "2026-11-13",
+        "lastReplyAt": "2026-11-27",
+        "replies": 371,
+        "summary": {
+          "zh": "楼主分享家长会见闻，是当前第一页跟帖最多的长帖之一。帖子于 11 月 13 日发出，现有 371 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster shares notes from a parent-teacher meeting; it is still one of the longest threads on the first page. Posted November 13, it now has 371 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "北大才子邵鑫精讲《古文观止》，需要自取",
+          "en": "A lecture series on Guwen Guanzhi, available to pick up"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2588796",
+        "author": "missxc",
+        "postedAt": "2026-09-25",
+        "lastReplyAt": "2026-11-27",
+        "replies": 17,
+        "summary": {
+          "zh": "楼主分享一套《古文观止》讲解资源。帖子于 9 月 25 日发出，现有 17 层跟帖，最新回复在 11 月 27 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster shares a lecture resource on Guwen Guanzhi. Posted September 25, it has 17 replies, the latest on November 27. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "关于十大顿悟帖，想起自己的成长",
+          "en": "A “top ten insights” thread prompts reflections on growing up"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/956284",
+        "author": "sagacitys",
+        "postedAt": "2019-07-10",
+        "lastReplyAt": "2026-11-26",
+        "replies": 181,
+        "summary": {
+          "zh": "这是 2019 年的旧帖，楼主由「十大顿悟」谈到自己的成长，现有 181 层跟帖，最新回复在 11 月 26 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "A 2019 thread in which the original poster turns a “top ten insights” list into reflections on growing up; it now has 181 replies, the latest on November 26. The body was not opened, so this summary uses only the title and reply data."
+        }
+      },
+      {
+        "title": {
+          "zh": "三年级怎么练字",
+          "en": "How should a third-grader practice handwriting?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2598738",
+        "author": "gudiyoulan",
+        "postedAt": "2026-11-21",
+        "lastReplyAt": "2026-11-26",
+        "replies": 12,
+        "summary": {
+          "zh": "楼主询问三年级孩子该如何练字。帖子于 11 月 21 日发出，现有 12 层跟帖，最新回复在 11 月 26 日。因未打开正文，摘要只根据标题和回复数据撰写。",
+          "en": "The original poster asks how a third-grader should practice handwriting. Posted November 21, it has 12 replies, the latest on November 26. The body was not opened, so this summary uses only the title and reply data."
+        }
+      }
+    ]
+  },
+  "todos": [
+    {
+      "text": {
+        "zh": "今日重心（周一去敏）：工作上优先推进生产架构拆解与上线规划，以及流式语音识别接入；上午需更新 native 周报，晚上还有架构基准测试要更新。同时推进 2027 服务端目标与年底述职准备，并保持技术文章阅读和相关课程学习。今天是早健身日，白天回暖、无降水，但午后阵风可达 6 级，往返注意防风。",
+        "en": "Monday focus (sanitized): at work, the priorities are breaking down the production architecture and the launch plan, plus streaming speech-recognition integration; the native weekly update is due in the morning, and an architecture benchmark update is due in the evening. Also move the 2027 server-side goals and year-end review prep, and keep up technical-article reading and related coursework. Today is a morning-gym day: it warms up and stays dry, but afternoon gusts can reach force 6, so watch the wind on the way."
+      },
+      "priority": "high"
+    }
+  ]
+}
