@@ -704,7 +704,9 @@ function sectionParenting(p) {
 }
 
 function renderTodosInto(date) {
-  const todos = state.edition.todos || [];
+  // 兼容 2026-12-03 起写成单个对象的 todos：统一转成数组
+  const rawTodos = state.edition.todos || [];
+  const todos = Array.isArray(rawTodos) ? rawTodos : [rawTodos];
   const saved = JSON.parse(localStorage.getItem(`xzb-todos-${date}`) || '{}');
   const card = $('#todos-card');
   card.innerHTML = `
