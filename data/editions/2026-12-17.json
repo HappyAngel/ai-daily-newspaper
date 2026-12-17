@@ -1,0 +1,1756 @@
+{
+  "date": "2026-12-17",
+  "weather": {
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "condition": {
+      "zh": "晴",
+      "en": "Sunny"
+    },
+    "icon": "sunny",
+    "temp": "-7 ~ 2°C",
+    "feels": "体感 -10.7°C（08:28 实况 -7.0°C）",
+    "humidity": "82%",
+    "wind": {
+      "zh": "实况东南风 4.3 km/h（风力 1 级），阵风 4.3 km/h（1 级）；今日预报阵风 40.7 km/h（6 级）；大风蓝色预警生效中（17 日白天至前半夜阵风 6、7 级）",
+      "en": "Now: SE 4.3 km/h (force 1), gusts 4.3 km/h (force 1); today’s forecast gusts 40.7 km/h (force 6); blue wind warning in effect (gusts force 6–7 during the day and early night of the 17th)"
+    },
+    "air": {
+      "zh": "良（08:00 中国 AQI 54，PM2.5 37，PM10 55）",
+      "en": "Moderate (08:00 China AQI 54, PM2.5 37, PM10 55)"
+    },
+    "sunrise": "07:30",
+    "sunset": "16:51",
+    "tip": {
+      "zh": "今天周四，周四或周五可选一天跑步；北京大风蓝色预警生效中，今日阵风 6 级，与户外跑冲突，建议改到周五或改室内训练。周五早健身，阵风 4 级，若周五户外跑留意阵风。未来 7 天无明显降水。数据来源：中国天气/华风爱科。\n📅 未来7天：\n• 周四 12/17：晴，-7~2°C，阵风 40.7 km/h（6 级），降水 1%，空气优；可选跑日，大风蓝色预警，阵风与户外跑冲突\n• 周五 12/18：晴，-6~0°C，阵风 27.8 km/h（4 级），降水 0%，空气优；早健身日，也是可选跑日，留意阵风\n• 周六 12/19：晴，-9~1°C，阵风 20.4 km/h（4 级），降水 0%，空气优\n• 周日 12/20：晴，-8~2°C，阵风 14.8 km/h（3 级），降水 0%，空气优\n• 周一 12/21：晴转多云，-7~3°C，阵风 16.7 km/h（3 级），降水 0%，空气良；早健身日\n• 周二 12/22：多云转晴，-7~4°C，阵风 13.0 km/h（3 级），降水 0%，空气良；冬季中午跑日\n• 周三 12/23：晴转多云，-6~3°C，阵风 13.0 km/h（3 级），降水 1%，空气良",
+      "en": "Today is Thursday, so pick Thursday or Friday for a run; Beijing’s blue wind warning is in effect and gusts reach force 6 today, which conflicts with an outdoor run — move it to Friday or train indoors. Friday is a morning gym day with force-4 gusts, so watch the wind if you run outdoors then. No significant precipitation is forecast over the next 7 days. Source: China Weather / Huafeng Aike.\n📅 Next 7 days:\n• Thu 12/17: sunny, -7 to 2°C, gusts 40.7 km/h (force 6), 1% precipitation, Good air; optional run day — blue wind warning, gusts conflict with an outdoor run\n• Fri 12/18: sunny, -6 to 0°C, gusts 27.8 km/h (force 4), 0% precipitation, Good air; morning gym and optional run day — watch the gusts\n• Sat 12/19: sunny, -9 to 1°C, gusts 20.4 km/h (force 4), 0% precipitation, Good air\n• Sun 12/20: sunny, -8 to 2°C, gusts 14.8 km/h (force 3), 0% precipitation, Good air\n• Mon 12/21: sunny turning cloudy, -7 to 3°C, gusts 16.7 km/h (force 3), 0% precipitation, Moderate air; morning gym\n• Tue 12/22: cloudy turning sunny, -7 to 4°C, gusts 13.0 km/h (force 3), 0% precipitation, Moderate air; winter midday run\n• Wed 12/23: sunny turning cloudy, -6 to 3°C, gusts 13.0 km/h (force 3), 1% precipitation, Moderate air"
+    }
+  },
+  "aiTech": {
+    "openingSummary": {
+      "zh": {
+        "greeting": "小熊早上好！",
+        "lead": "今天最大的产品消息：Google 发布 Gemini Live Duplex 1 与 Gemini Live 1，并推出网络安全模型 Gemini Titanium；Meta 发布 Muse Video 2 与 Muse Image 2。",
+        "important": {
+          "title": "重要消息",
+          "items": [
+            "Google 发布全双工模型 Gemini Live Duplex 1 和 Gemini Live 1，在 Artificial Analysis 语音对话指数上分列第一、第三。",
+            "Google 发布网络安全防御模型 Gemini Titanium，仅向经审核的合作伙伴开放。",
+            "Meta 发布 Muse Video 2 与 Muse Image 2，支持多镜头生成和自然语言视频编辑。",
+            "Hermes Agent v1.0.6、OpenClaw 2026.12.13、Claude Code v2.1.351 发布，DeepSeek Harness 更新到 v0.3.0-rc.3。"
+          ]
+        },
+        "sections": [
+          {
+            "title": "X 与 Claude 动态",
+            "body": "Codex 桌面端默认审批改为「Approve for me」；Claude for Outlook 正式可用；ChatGPT 介绍 dot 的隐私控制。"
+          },
+          {
+            "title": "模型榜单",
+            "body": "CursorBench 4.1 较昨日无更新，性价比第一仍是 Muse Ember 1.1 Low，官方得分第一仍是 GPT-6.3 Astra Max。"
+          },
+          {
+            "title": "论文、天气与行情",
+            "body": "alphaXiv 前三为「2026 年 AI 百大论文」、ArtRL 和 PDE 世界模型 OLM。北京今日晴、有大风蓝色预警；小米 12 月 16 日收于 24.640 港元，跌 1.83%。"
+          }
+        ]
+      },
+      "en": {
+        "greeting": "Good morning!",
+        "lead": "Today’s biggest product news: Google released Gemini Live Duplex 1 and Gemini Live 1 and introduced the cybersecurity model Gemini Titanium; Meta released Muse Video 2 and Muse Image 2.",
+        "important": {
+          "title": "Headlines",
+          "items": [
+            "Google released Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at once, and Gemini Live 1, which supports 70+ languages; they rank #1 and #3 on the Artificial Analysis Speech-to-Speech Index.",
+            "Google introduced Gemini Titanium, a frontier cybersecurity model for defense, available to vetted partners through the new Fairwind Beacon tier.",
+            "Meta released Muse Video 2 and Muse Image 2, with multi-shot generation, video extension and natural-language video editing, rolling out in the Meta Model API and elsewhere.",
+            "Hermes Agent shipped v1.0.5 and v1.0.6, OpenClaw shipped 2026.12.13, Claude Code shipped v2.1.349 through v2.1.351, and DeepSeek Harness moved to the pre-release v0.3.0-rc.3."
+          ]
+        },
+        "sections": [
+          {
+            "title": "X and Claude updates",
+            "body": "“Approve for me” is now the default approval setting in the Codex desktop app; Claude for Outlook is generally available and plugins can offer sign-in with a Claude account; ChatGPT outlined privacy controls for dot."
+          },
+          {
+            "title": "Model leaderboard",
+            "body": "CursorBench 4.1 is unchanged versus yesterday: Muse Ember 1.1 Low still leads on value, and GPT-6.3 Astra Max still leads on official score."
+          },
+          {
+            "title": "Papers, weather and markets",
+            "body": "The top three on alphaXiv are “The Top 100 AI Papers in 2026”, ArtRL and the PDE world model OLM. Beijing is sunny today with a blue wind warning; Xiaomi closed at HK$24.640 on 16 December, down 1.83%."
+          }
+        ]
+      }
+    },
+    "xPosts": [
+      {
+        "author": "Google",
+        "handle": "@Google",
+        "time": "12-17 04:02（北京时间）",
+        "summary": {
+          "zh": "Google 介绍首个全双工模型 Gemini Live Duplex 1，可同时看、听、说；它与升级后的实时语音模型 Gemini Live 1（支持 70 多种语言）一同发布，两者在 Artificial Analysis 语音对话指数上分列第一和第三。",
+          "en": "Google introduced Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at the same time; it launches alongside the upgraded real-time voice model Gemini Live 1 (70+ languages), and the two take #1 and #3 on the Artificial Analysis Speech-to-Speech Index."
+        },
+        "link": "https://x.com/Google/status/2133291707957416059",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-google-gemini-live.jpg",
+            "caption": {
+              "zh": "帖子视频封面：Gemini Live 系列（已镜像到本地）",
+              "en": "Video thumbnail from the post: the Gemini Live models (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "Google",
+        "handle": "@Google",
+        "time": "12-17 00:01（北京时间）",
+        "summary": {
+          "zh": "Google 发布前沿网络安全模型 Gemini Titanium，主打网络防御的前沿性能；通过 Fairwind Beacon 向经批准的合作伙伴提供，这是 Fairwind 计划中新增的层级，审核更严、安全控制最强。",
+          "en": "Google introduced Gemini Titanium, its frontier cybersecurity model with state-of-the-art performance for cyber defense; it is available to approved partners through Fairwind Beacon, a new tier of the Fairwind Program with additional vetting and the strongest security controls."
+        },
+        "link": "https://x.com/Google/status/2133231118652473750",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-google-titanium.jpg",
+            "caption": {
+              "zh": "帖子视频封面：Gemini Titanium（已镜像到本地）",
+              "en": "Video thumbnail from the post: Gemini Titanium (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "AI at Meta",
+        "handle": "@AIatMeta",
+        "time": "12-17 06:08（北京时间）",
+        "summary": {
+          "zh": "Meta 发布迄今最强的媒体模型 Muse Video 2 和 Muse Image 2：前者支持多镜头生成、视频延长和带同步原生音频的自然语言视频编辑，后者提升文生图真实感、单图精确编辑和多轮身份保持；开始在 Meta Model API、Muse 及各应用中推出。",
+          "en": "Meta introduced Muse Video 2 and Muse Image 2, its most capable media models yet: Video 2 brings multi-shot generation, seamless video extension and natural-language video-to-video editing with synchronized native audio, while Image 2 advances text-to-image realism, precise single-image editing and multi-turn identity preservation; rolling out in the Meta Model API, Muse and Meta’s apps."
+        },
+        "link": "https://x.com/AIatMeta/status/2133323393197887676",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-meta-muse2.jpg",
+            "caption": {
+              "zh": "帖子视频封面：Muse Video 2 与 Muse Image 2（已镜像到本地）",
+              "en": "Video thumbnail from the post: Muse Video 2 and Muse Image 2 (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "Claude",
+        "handle": "@claudeai",
+        "time": "12-17 01:14（北京时间）",
+        "summary": {
+          "zh": "@claudeai 宣布 Claude for Outlook 在所有付费计划正式可用，与 Excel、PowerPoint、Word 版 Claude 并列；同时 Word 新增修订（redlining）能力，PowerPoint 生成幻灯片更快。",
+          "en": "@claudeai announced that Claude for Outlook is generally available on all paid plans, joining Claude for Excel, PowerPoint and Word; Word also gains new redlining capabilities and PowerPoint builds decks faster."
+        },
+        "link": "https://x.com/claudeai/status/2133249367868092649",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-claudeai-m365.jpg",
+            "caption": {
+              "zh": "帖子视频封面：Claude for Microsoft 365（已镜像到本地）",
+              "en": "Video thumbnail from the post: Claude for Microsoft 365 (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "OpenAI Developers",
+        "handle": "@OpenAIDevs",
+        "time": "12-17 02:29（北京时间）",
+        "summary": {
+          "zh": "OpenAI 开发者账号称，从今天起 Codex 桌面端默认审批设置为「Approve for me」；用户或 ChatGPT Business、Enterprise 管理员若已选过审批设置则保持不变，使用 ChatGPT 登录时自动审查不计入用量限额。",
+          "en": "OpenAI’s developer account said “Approve for me” is now the default approval setting in the Codex desktop app; if you or your ChatGPT Business or Enterprise admin already chose an approval setting it stays unchanged, and auto-review does not count against usage limits when signed in with ChatGPT."
+        },
+        "link": "https://x.com/OpenAIDevs/status/2133268232807358505"
+      },
+      {
+        "author": "ChatGPT",
+        "handle": "@ChatGPT",
+        "time": "12-17 03:30（北京时间）",
+        "summary": {
+          "zh": "ChatGPT 介绍 dot 的隐私保护：用户可选择 dot 能访问的内容、自行设定边界，并管理自己的信息如何被使用。",
+          "en": "ChatGPT outlined privacy protections built into dots: you choose what your dot can access, set your own boundaries and manage how your information is used."
+        },
+        "link": "https://x.com/ChatGPT/status/2133283579195195751",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-chatgpt-dot-privacy.jpg",
+            "caption": {
+              "zh": "帖子视频封面：dot 隐私设置（已镜像到本地）",
+              "en": "Video thumbnail from the post: dot privacy controls (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "Google",
+        "handle": "@Google",
+        "time": "12-17 02:06（北京时间）",
+        "summary": {
+          "zh": "Gemini Notebook 自上线以来已生成超过 2.5 亿个 Audio Overviews，现开始以测试版推出新形式 Immersive Audio Overviews，可加入音乐和音效，调整口音、语气、语言和主持人角色，并选择纪录片、调查报道、新闻简报等节目形式。",
+          "en": "More than 250 million Audio Overviews have been created in Gemini Notebook since launch, and a new beta format, Immersive Audio Overviews, is rolling out: add music and sound effects, steer accent, tone, language and host roles, and pick show formats such as documentary, investigative report or news brief."
+        },
+        "link": "https://x.com/Google/status/2133262450254393371",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/x-google-audio-overviews.jpg",
+            "caption": {
+              "zh": "帖子视频封面：Immersive Audio Overviews（已镜像到本地）",
+              "en": "Video thumbnail from the post: Immersive Audio Overviews (mirrored locally)"
+            }
+          }
+        ]
+      }
+    ],
+    "engBlogs": [
+      {
+        "source": {
+          "zh": "Google DeepMind 博客",
+          "en": "Google DeepMind blog"
+        },
+        "title": {
+          "zh": "Gemini Live 1 与 Gemini Live Duplex 1：推动自然对话的前沿",
+          "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        "summary": {
+          "zh": "两款模型都基于 Gemini 4 Live 升级，声音更自然、有表现力，并支持实时视频和屏幕理解。Gemini Live 1 面向全球规模的语音智能体，支持 70 多种语言和 2000 多种声音，多语言任务完成和边思考边调用多步工具的表现更好；Gemini Live Duplex 1 是首个全双工模型，能同时看、听、说，主要优化英语。两者可在 Google AI Studio 试用并可通过 Live Interactions API 开发，Gemini Live 1 已在 Gemini 应用移动端上线；均支持隐式上下文缓存，缓存输入 tokens 享 95% 折扣。",
+          "en": "Both models build on an upgraded Gemini 4 Live foundation, with more natural, expressive voices and real-time video and screen understanding. Gemini Live 1 targets voice agents at global scale across 70+ languages and 2000+ voices, with stronger multilingual task completion and smoother tool use while thinking; Gemini Live Duplex 1 is the first full-duplex model that sees, listens and talks at once, mainly optimized for English. Both can be tried in Google AI Studio and used via the Live Interactions API, and Gemini Live 1 is live on mobile in the Gemini app; implicit context caching gives a 95% discount on cached input tokens."
+        },
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/gemini-live-og.jpg",
+            "caption": {
+              "zh": "Google DeepMind 博客配图：Gemini Live 1 与 Gemini Live Duplex 1（已镜像到本地）",
+              "en": "Google DeepMind blog image: Gemini Live 1 and Gemini Live Duplex 1 (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "source": {
+          "zh": "Google DeepMind 博客",
+          "en": "Google DeepMind blog"
+        },
+        "title": {
+          "zh": "用 Gemini Titanium 推进前沿网络防御",
+          "en": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        "summary": {
+          "zh": "Gemini Titanium 是 Google 面向网络防御的前沿网络安全模型，只通过 Fairwind 计划新增的 Fairwind Beacon 层级向经额外审核的合作伙伴开放，Google 内部团队也已开始使用。Chrome 安全团队借助 CodeMender 测试时，它发现的已验证漏洞是同类竞争模型的 5 倍，其中包括 140 个此前未知的漏洞；Wiz 在其 AI 渗透测试工具中用它在一次运行的 15 分钟内完成从未授权访问到云端绕过的攻击链。",
+          "en": "Gemini Titanium is Google’s frontier cybersecurity model for cyber defense, available only to additionally vetted partners through the new Fairwind Beacon tier of the Fairwind Program; select Google teams have started using it too. In Chrome security team tests with CodeMender it found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown ones; inside Wiz’s AI penetration tester it went from an initial clue to a cloud access bypass in 15 minutes within a single run."
+        },
+        "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/gemini-titanium-og.jpg",
+            "caption": {
+              "zh": "Google DeepMind 博客配图：Gemini Titanium（已镜像到本地）",
+              "en": "Google DeepMind blog image: Gemini Titanium (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "source": {
+          "zh": "Claude 博客",
+          "en": "Claude blog"
+        },
+        "title": {
+          "zh": "推进 Microsoft 365 中的 Claude",
+          "en": "Advancing Claude for Microsoft 365"
+        },
+        "summary": {
+          "zh": "Claude for Outlook 在所有付费计划正式可用，可帮助处理未读邮件、起草回复，并支持保存写作风格反馈和周期性会议。Word 中的修订改为集中列出，便于逐条接受或拒绝，并新增展开的侧栏；PowerPoint 更擅长遵循公司模板、选择合适图表，还能同时处理多张幻灯片。",
+          "en": "Claude for Outlook is generally available on all paid plans, helping catch up on unread email and draft replies, with saved writing-style feedback and support for recurring meetings. In Word, tracked changes are now listed in one place to accept or reject, with an expanded sidebar; PowerPoint follows company templates better, picks sensible charts and can work on several slides at once."
+        },
+        "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/claude-m365-og.jpg",
+            "caption": {
+              "zh": "Claude 博客配图：Microsoft 365 中的 Claude（已镜像到本地）",
+              "en": "Claude blog image: Claude for Microsoft 365 (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "source": {
+          "zh": "Claude 博客",
+          "en": "Claude blog"
+        },
+        "title": {
+          "zh": "让用户用 Claude 账号注册并连接你的插件",
+          "en": "Let users sign up and connect to your plugin with their Claude account"
+        },
+        "summary": {
+          "zh": "开发者现在可以为插件添加「用 Claude 登录」，目前为测试版：用户可用 Claude 账号注册或登录支持的插件，减少注册流失；已有插件账号的用户也可以用 Claude 账号关联。开发者还可在自己应用或网站的登录页加入 Claude 登录。",
+          "en": "Developers can now add Claude as a sign-in option for their plugin, in beta: users can sign up or sign in to supported plugins with their Claude account, reducing drop-off at sign-up, and existing plugin users can link their account. Developers can also add Claude sign-in on their own app or website login page."
+        },
+        "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/claude-plugin-signin-og.jpg",
+            "caption": {
+              "zh": "Claude 博客配图：插件用 Claude 账号登录（已镜像到本地）",
+              "en": "Claude blog image: plugin sign-in with a Claude account (mirrored locally)"
+            }
+          }
+        ]
+      }
+    ],
+    "alphaxivTop3": [
+      {
+        "rank": 1,
+        "title": {
+          "zh": "2026 年 AI 百大论文",
+          "en": "The Top 100 AI Papers in 2026"
+        },
+        "authors": {
+          "zh": "Rehaan Ahmad、Lino Le Van、Daniel Kim（alphaXiv）",
+          "en": "Rehaan Ahmad, Lino Le Van, Daniel Kim (alphaXiv)"
+        },
+        "summary": {
+          "zh": "今日 alphaXiv 热门榜第一，仍是 12 月 15 日发布的 alphaXiv 年度盘点文章，页面简介为「从可解释性到机器人技术的 AI 一年」。",
+          "en": "Still first on today’s alphaXiv trending list; the alphaXiv year-end roundup published on 15 December, described as “a year in AI, from interpretability to robotics”."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/alphaxiv-top100.png",
+            "caption": {
+              "zh": "alphaXiv「2026 年 AI 百大论文」封面图（已镜像到本地）",
+              "en": "alphaXiv “The Top 100 AI Papers in 2026” cover image (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": {
+          "zh": "ArtRL：为智能体强化学习在线自适应改写任务",
+          "en": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
+        },
+        "authors": {
+          "zh": "Yichuan Wang、Zhifei Li 等（UC Berkeley、Meta Superintelligence Labs）",
+          "en": "Yichuan Wang, Zhifei Li, and others (UC Berkeley, Meta Superintelligence Labs)"
+        },
+        "summary": {
+          "zh": "今日热门榜第二，与昨日相同。长周期智能体强化学习中，随着策略变强，固定任务要么变得过于简单、要么仍然够不着，都难以提供学习信号。ArtRL 让编码智能体在任务没有信号时阅读轨迹并改写任务的指令、环境、参考解和验证器，配合轨迹引导改写、两级任务记忆、解耦验证和异步任务刷新。仅用强化学习（不做 SFT）和 1,235 个种子任务，就把 Qwen3.5-9B 在 Terminal-Bench 2.1 上从 22.2% 提升到 40.2%，高于固定任务强化学习的 31.0%。",
+          "en": "Second on today’s trending list, same as yesterday. In long-horizon agentic RL, as the policy improves, fixed tasks become either trivially solved or still out of reach, and neither provides a learning signal. ArtRL has a coding agent read rollouts and rewrite a task’s instruction, environment, reference solution and verifier when it gives no signal, with trace-guided rewriting, two-level task memory, decoupled verification and asynchronous task refresh. With RL only (no SFT) on 1,235 seed tasks, it lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, versus 31.0% for fixed-task RL."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.21970",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/alphaxiv-2612.21970.png",
+            "caption": {
+              "zh": "ArtRL 论文首页缩略图（已镜像到本地）",
+              "en": "ArtRL paper first-page thumbnail (mirrored locally)"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": {
+          "zh": "算子语言模型：精度媲美数值求解器的 PDE 世界模型",
+          "en": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"
+        },
+        "authors": {
+          "zh": "Juan Diego Toscano、Qile Jiang、George Em Karniadakis（布朗大学）",
+          "en": "Juan Diego Toscano, Qile Jiang, George Em Karniadakis (Brown University)"
+        },
+        "summary": {
+          "zh": "今日热门榜第三（昨日第三的 JiT-World 已不在前三）。论文提出算子语言模型 OLM，可直接从文字描述、稀疏测量或少量样例出发，求解 30 类偏微分方程（PDE）。OLM 用 JEPA 训练，学到按方程特性自组织的算子隐空间；它先给出快速预测，再由经典求解器按识别出的方程校正，以远低于前沿 LLM 智能体的时间和成本达到求解器精度，还能识别随时间变化的方程、恢复从未观测的耦合场，并重建从圆柱尾流到小鼠脑脊液流动的实验流场。",
+          "en": "Third on today’s trending list (JiT-World, third yesterday, is no longer in the top three). The paper introduces the operator language model (OLM), which solves PDEs across 30 families directly from written descriptions, sparse measurements or a few examples. Trained with a JEPA, OLM learns an operator latent space that organizes itself by equation characteristics; it returns a fast prediction that a classical solver corrects using the identified equation, reaching solver precision at a small fraction of the time and cost of frontier LLM agents, and it identifies equations that change over time, recovers unobserved coupled fields and reconstructs experimental flows from a cylinder wake to cerebrospinal fluid in a mouse brain."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.22806",
+        "images": [
+          {
+            "src": "data/editions/2026-12-17/images/alphaxiv-2612.22806.png",
+            "caption": {
+              "zh": "OLM 论文首页缩略图（已镜像到本地）",
+              "en": "OLM paper first-page thumbnail (mirrored locally)"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "aiProducts": {
+    "items": [
+      {
+        "name": "Hermes Agent",
+        "tag": "release",
+        "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+        "summary": {
+          "zh": "发布新稳定版 v1.0.5（北京时间 12 月 16 日 21:28）和 v1.0.6（12 月 17 日 07:03），稳定版由昨日的 v1.0.4 升至 v1.0.6。v1.0.5 汇总了 v1.0.4 以来合并的 358 个 PR，包括具名 SSH 机器作为智能体设备、hermes machines 命令、可调完成提示音量、显示 Codex 额度重置时间等，完整说明将随 v1.1.0 发布。v1.0.6 修复 Hermes Cloud 配对成功但移动推送通知断开的问题；桌面端会提示已从崩溃中恢复，聊天中会缩小内嵌图片并防止服务商拒绝过大请求时重置会话。",
+          "en": "New stable releases v1.0.5 (21:28 Beijing time on 16 December) and v1.0.6 (07:03 on 17 December), so the stable version moved from v1.0.4 yesterday to v1.0.6. v1.0.5 rolls up 358 PRs merged since v1.0.4, including named SSH machines as agent devices, the hermes machines command, adjustable completion sound volume and Codex quota reset times; full notes will come with v1.1.0. v1.0.6 fixes mobile push notifications staying disconnected after successful pairing on Hermes Cloud; the desktop app now says when it has recovered from a crash, and chat shrinks inline images and avoids resetting the session when a provider rejects an oversized request."
+        }
+      },
+      {
+        "name": "OpenClaw",
+        "tag": "release",
+        "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+        "summary": {
+          "zh": "发布新稳定版 2026.12.13（北京时间 12 月 16 日 23:56），npm latest 由昨日的 2026.12.12 变为 2026.12.13。官方称这是补丁版本，重点是让对话持续运行、让更新更可靠，并修复模型设置和定时任务的问题，规模为 121 个 PR、49 位贡献者：修复 macOS 上 Git 重装后 Gateway 版本落后于命令行、设备配对生成二维码时报重复列错误等问题；更新通知会回到发起更新的对话，并说明更新完成、失败或已回滚。beta 为 2026.12.15-beta.2。",
+          "en": "New stable release 2026.12.13 (23:56 Beijing time on 16 December); npm latest moved from 2026.12.12 yesterday to 2026.12.13. OpenClaw describes it as a patch focused on keeping chats running, making updates more reliable and fixing model settings and scheduled tasks, with 121 pull requests from 49 contributors: fixes include Git reinstalls on macOS leaving the Gateway older than the CLI and device pairing failing with a duplicate column error when generating a QR code; update notices return to the chat that requested the update and say whether it finished, failed or rolled back. Beta is 2026.12.15-beta.2."
+        }
+      },
+      {
+        "name": "DeepSeek Harness",
+        "tag": "update",
+        "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+        "summary": {
+          "zh": "发布新的预发布版 v0.3.0-rc.3（北京时间 12 月 16 日 16:23），npm latest 由昨日的 0.3.0-rc.2 变为 0.3.0-rc.3，仍无正式稳定版。默认启用自动电脑操作（CUA）插件，并优化对智能体和用户的引导提醒；CUA 投屏预览加入虚拟指针，显示智能体的移动轨迹和点击位置；另修复聊天模式启用插件时带入非预期工具、macOS 与 Windows 上的若干 CUA 截图和按键释放问题。",
+          "en": "New pre-release v0.3.0-rc.3 (16:23 Beijing time on 16 December); npm latest moved from 0.3.0-rc.2 yesterday to 0.3.0-rc.3, still with no formal stable release. The Computer Use (CUA) plugin is now enabled by default with improved guidance for agents and users; the CUA screen-cast preview adds a virtual pointer showing the agent’s movement path and clicks; fixes include Chat mode bringing in unexpected tools when plugins are enabled and several macOS and Windows CUA capture and key-release issues."
+        }
+      },
+      {
+        "name": "codex",
+        "tag": "unchanged",
+        "link": "https://github.com/openai/codex/releases",
+        "summary": {
+          "zh": "较昨日无更新，稳定版仍是 0.178.0，npm latest 仍为 0.178.0；此后只有 0.179.0-alpha.5 和 0.180.0-alpha.2 等 alpha 预发布。",
+          "en": "Unchanged versus yesterday; the stable release is still 0.178.0 and npm latest is still 0.178.0, with only alpha pre-releases such as 0.179.0-alpha.5 and 0.180.0-alpha.2 since then."
+        }
+      },
+      {
+        "name": "Claude",
+        "tag": "release",
+        "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+        "summary": {
+          "zh": "Claude Code 连发 v2.1.349（北京时间 12 月 17 日 02:15）、v2.1.350（03:45）和 v2.1.351（07:15），npm latest 由昨日的 2.1.348 变为 2.1.351，stable 标签仍为 2.1.345。v2.1.349 新增订阅 MCP 服务器事件（Pro、Max、Ultra 可选测试版）、内置检索 Claude API 文档的 Claude Platform 插件、MCP 服务器要求认证时的登录提示，以及用 CLAUDE_CODE_WEB_SEARCH_MODEL 指定执行网页搜索的模型，并修复多项回归和子智能体、MCP、插件问题；v2.1.350 和 v2.1.351 为问题修复和可靠性改进。Claude 更新日志 12 月 16 日新增：插件支持用 Claude 账号登录（测试版）、Claude Platform 的 OpenTelemetry 正式可用、Claude API Rust SDK 公开测试、PowerPoint 并行生成幻灯片、企业版 MCP tunnels 正式可用等。",
+          "en": "Claude Code shipped v2.1.349 (02:15 Beijing time on 17 December), v2.1.350 (03:45) and v2.1.351 (07:15); npm latest moved from 2.1.348 yesterday to 2.1.351, while the stable tag is still 2.1.345. v2.1.349 adds subscribing to MCP server events (opt-in beta on Pro, Max and Ultra), a built-in Claude Platform plugin that searches the Claude API docs, a sign-in prompt when an MCP server asks for authentication, and CLAUDE_CODE_WEB_SEARCH_MODEL to choose the web-search model, plus fixes for several regressions and subagent, MCP and plugin issues; v2.1.350 and v2.1.351 are bug fixes and reliability improvements. The Claude changelog added entries dated 16 December: plugin sign-in with a Claude account (beta), OpenTelemetry for the Claude Platform generally available, the Rust SDK for the Claude API in public beta, parallel slide building in PowerPoint, and MCP tunnels generally available on Enterprise."
+        }
+      },
+      {
+        "name": "Cursor",
+        "tag": "unchanged",
+        "link": "https://cursor.com/changelog",
+        "summary": {
+          "zh": "较昨日无更新，最新仍是 12 月 7 日的「Multiplayer Agents Everywhere you Work」。",
+          "en": "Unchanged versus yesterday; the latest entry is still “Multiplayer Agents Everywhere you Work” from 7 December."
+        }
+      },
+      {
+        "name": "Grok Bot",
+        "tag": "unchanged",
+        "link": "https://x.ai/changelog/bot",
+        "summary": {
+          "zh": "较昨日无更新，官方 changelog 最新仍是 12 月 14 日的 1.11.3，与 Homebrew cask 指向的客户端 1.11.3 一致。",
+          "en": "Unchanged versus yesterday; the official changelog’s latest is still 1.11.3 from 14 December, matching the 1.11.3 client that the Homebrew cask points to."
+        }
+      }
+    ]
+  },
+  "models": {
+    "cursorBench": {
+      "source": "https://cursor.com/cursorbench",
+      "asOf": "2026-12-17",
+      "version": "CursorBench 4.1",
+      "changeKind": "unchanged",
+      "changeSummary": {
+        "zh": "较昨日无更新。CursorBench 仍为 4.1，共 90 个配置；与 12 月 16 日的快照逐项对照，所有配置的官方排名、得分、单任务成本、tokens 和 steps 均相同，没有新上榜或下榜的配置，也没有版本升级。",
+        "en": "Unchanged versus yesterday. CursorBench is still 4.1 with 90 configurations; compared entry by entry with the 16 December snapshot, official ranks, scores, cost per task, tokens and steps are identical for every configuration, with none added or removed and no version upgrade."
+      },
+      "summary": {
+        "zh": "CursorBench 4.1 今日共 90 个配置，较昨日无更新。按得分÷单任务成本，性价比第一仍是 Muse Ember 1.1 Low（38.6% / $0.02，1,930 分/$），随后是 Muse Ember 1.1 Medium（42.5% / $0.03，1,416.67）、High（45.8% / $0.04，1,145）、Extra High（46.2% / $0.05，924）和 Max（47.1% / $0.06，785），前 5 全部是 Muse Ember 1.1；GPT-6.3 Astra 各档成本较高，未进入性价比前 10。官方得分第一仍是 GPT-6.3 Astra Max（67.7% / $11.36），第二 Gemini 4 Neon Extra High（65.4% / $10.67），第三 GPT-6.2 Astra Max（65.2% / $8.12），GPT-6.3 Astra Extra High（64.4%）和 High（62.1%）分列第四、第八。",
+        "en": "CursorBench 4.1 has 90 configurations today, unchanged versus yesterday. By score divided by cost per task, Muse Ember 1.1 Low still leads on value (38.6% / $0.02, 1,930 points per dollar), followed by Muse Ember 1.1 Medium (42.5% / $0.03, 1,416.67), High (45.8% / $0.04, 1,145), Extra High (46.2% / $0.05, 924) and Max (47.1% / $0.06, 785), so the top 5 are all Muse Ember 1.1; the GPT-6.3 Astra tiers cost more and do not enter the value top 10. By official score, GPT-6.3 Astra Max remains first (67.7% / $11.36), followed by Gemini 4 Neon Extra High (65.4% / $10.67) and GPT-6.2 Astra Max (65.2% / $8.12); GPT-6.3 Astra Extra High (64.4%) and High (62.1%) are fourth and eighth."
+      },
+      "leaderboard": [
+        {
+          "officialRank": 63,
+          "model": "Muse Ember 1.1 Low",
+          "score": 38.6,
+          "cost": 0.02,
+          "tokens": 20240,
+          "steps": 57,
+          "value": 1930,
+          "rank": 1
+        },
+        {
+          "officialRank": 55,
+          "model": "Muse Ember 1.1 Medium",
+          "score": 42.5,
+          "cost": 0.03,
+          "tokens": 28416,
+          "steps": 72,
+          "value": 1417,
+          "rank": 2
+        },
+        {
+          "officialRank": 44,
+          "model": "Muse Ember 1.1 High",
+          "score": 45.8,
+          "cost": 0.04,
+          "tokens": 36704,
+          "steps": 87,
+          "value": 1145,
+          "rank": 3
+        },
+        {
+          "officialRank": 42,
+          "model": "Muse Ember 1.1 Extra High",
+          "score": 46.2,
+          "cost": 0.05,
+          "tokens": 45276,
+          "steps": 98,
+          "value": 924,
+          "rank": 4
+        },
+        {
+          "officialRank": 39,
+          "model": "Muse Ember 1.1 Max",
+          "score": 47.1,
+          "cost": 0.06,
+          "tokens": 54930,
+          "steps": 112,
+          "value": 785,
+          "rank": 5
+        },
+        {
+          "officialRank": 89,
+          "model": "GPT-6 Luna Low",
+          "score": 15.6,
+          "cost": 0.02,
+          "tokens": 4638,
+          "steps": 22,
+          "value": 780,
+          "rank": 6
+        },
+        {
+          "officialRank": 85,
+          "model": "GPT-6 Luna Medium",
+          "score": 25.5,
+          "cost": 0.07,
+          "tokens": 20108,
+          "steps": 46,
+          "value": 364,
+          "rank": 7
+        },
+        {
+          "officialRank": 83,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 348,
+          "rank": 8
+        },
+        {
+          "officialRank": 81,
+          "model": "GPT-6 Luna High",
+          "score": 28.9,
+          "cost": 0.1,
+          "tokens": 33026,
+          "steps": 56,
+          "value": 289,
+          "rank": 9
+        },
+        {
+          "officialRank": 80,
+          "model": "GPT-6 Luna Extra High",
+          "score": 31.0,
+          "cost": 0.11,
+          "tokens": 40859,
+          "steps": 62,
+          "value": 282,
+          "rank": 10
+        }
+      ],
+      "officialLeaderboard": [
+        {
+          "officialRank": 1,
+          "model": "GPT-6.3 Astra Max",
+          "score": 67.7,
+          "cost": 11.36,
+          "tokens": 57249,
+          "steps": 86,
+          "value": 5.96,
+          "rank": 1
+        },
+        {
+          "officialRank": 2,
+          "model": "Gemini 4 Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13,
+          "rank": 2
+        },
+        {
+          "officialRank": 3,
+          "model": "GPT-6.2 Astra Max",
+          "score": 65.2,
+          "cost": 8.12,
+          "tokens": 44536,
+          "steps": 80,
+          "value": 8.03,
+          "rank": 3
+        },
+        {
+          "officialRank": 4,
+          "model": "GPT-6.3 Astra Extra High",
+          "score": 64.4,
+          "cost": 6.49,
+          "tokens": 22159,
+          "steps": 60,
+          "value": 9.92,
+          "rank": 4
+        },
+        {
+          "officialRank": 5,
+          "model": "Gemini 4 Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74,
+          "rank": 5
+        },
+        {
+          "officialRank": 6,
+          "model": "GPT-6.2 Astra Extra High",
+          "score": 63.1,
+          "cost": 6.44,
+          "tokens": 30190,
+          "steps": 66,
+          "value": 9.8,
+          "rank": 6
+        },
+        {
+          "officialRank": 7,
+          "model": "GPT-6.2 Astra High",
+          "score": 62.8,
+          "cost": 5.36,
+          "tokens": 23886,
+          "steps": 61,
+          "value": 11.72,
+          "rank": 7
+        },
+        {
+          "officialRank": 8,
+          "model": "GPT-6.3 Astra High",
+          "score": 62.1,
+          "cost": 4.27,
+          "tokens": 15757,
+          "steps": 50,
+          "value": 14.54,
+          "rank": 8
+        },
+        {
+          "officialRank": 9,
+          "model": "Gemini 4 Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22,
+          "rank": 9
+        },
+        {
+          "officialRank": 10,
+          "model": "Gemini 4 Hydrogen Extra High",
+          "score": 61.4,
+          "cost": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "value": 7.59,
+          "rank": 10
+        }
+      ],
+      "snapshot": [
+        {
+          "officialRank": 1,
+          "model": "GPT-6.3 Astra Max",
+          "score": 67.7,
+          "cost": 11.36,
+          "tokens": 57249,
+          "steps": 86,
+          "value": 5.96,
+          "rank": 84
+        },
+        {
+          "officialRank": 2,
+          "model": "Gemini 4 Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13,
+          "rank": 82
+        },
+        {
+          "officialRank": 3,
+          "model": "GPT-6.2 Astra Max",
+          "score": 65.2,
+          "cost": 8.12,
+          "tokens": 44536,
+          "steps": 80,
+          "value": 8.03,
+          "rank": 73
+        },
+        {
+          "officialRank": 4,
+          "model": "GPT-6.3 Astra Extra High",
+          "score": 64.4,
+          "cost": 6.49,
+          "tokens": 22159,
+          "steps": 60,
+          "value": 9.92,
+          "rank": 65
+        },
+        {
+          "officialRank": 5,
+          "model": "Gemini 4 Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74,
+          "rank": 67
+        },
+        {
+          "officialRank": 6,
+          "model": "GPT-6.2 Astra Extra High",
+          "score": 63.1,
+          "cost": 6.44,
+          "tokens": 30190,
+          "steps": 66,
+          "value": 9.8,
+          "rank": 66
+        },
+        {
+          "officialRank": 7,
+          "model": "GPT-6.2 Astra High",
+          "score": 62.8,
+          "cost": 5.36,
+          "tokens": 23886,
+          "steps": 61,
+          "value": 11.72,
+          "rank": 61
+        },
+        {
+          "officialRank": 8,
+          "model": "GPT-6.3 Astra High",
+          "score": 62.1,
+          "cost": 4.27,
+          "tokens": 15757,
+          "steps": 50,
+          "value": 14.54,
+          "rank": 56
+        },
+        {
+          "officialRank": 9,
+          "model": "Gemini 4 Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22,
+          "rank": 77
+        },
+        {
+          "officialRank": 10,
+          "model": "Gemini 4 Hydrogen Extra High",
+          "score": 61.4,
+          "cost": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "value": 7.59,
+          "rank": 75
+        },
+        {
+          "officialRank": 11,
+          "model": "Fable 5.2 Max",
+          "score": 61.3,
+          "cost": 48.11,
+          "tokens": 541003,
+          "steps": 295,
+          "value": 1.27,
+          "rank": 90
+        },
+        {
+          "officialRank": 12,
+          "model": "Gemini 4 Carbon Medium",
+          "score": 60.4,
+          "cost": 7.22,
+          "tokens": 103189,
+          "steps": 83,
+          "value": 8.37,
+          "rank": 72
+        },
+        {
+          "officialRank": 13,
+          "model": "Fable 5.2 Extra High",
+          "score": 58.8,
+          "cost": 17.84,
+          "tokens": 194918,
+          "steps": 122,
+          "value": 3.3,
+          "rank": 89
+        },
+        {
+          "officialRank": 14,
+          "model": "GPT-6.2 Astra Medium",
+          "score": 58.8,
+          "cost": 3.17,
+          "tokens": 13362,
+          "steps": 47,
+          "value": 18.55,
+          "rank": 48
+        },
+        {
+          "officialRank": 15,
+          "model": "Opus 5.5 Max",
+          "score": 58.1,
+          "cost": 11.88,
+          "tokens": 213070,
+          "steps": 144,
+          "value": 4.89,
+          "rank": 87
+        },
+        {
+          "officialRank": 16,
+          "model": "Gemini 4 Neon Medium",
+          "score": 57.7,
+          "cost": 3.07,
+          "tokens": 47059,
+          "steps": 41,
+          "value": 18.79,
+          "rank": 47
+        },
+        {
+          "officialRank": 17,
+          "model": "GPT-6.2 Sol Max",
+          "score": 57.3,
+          "cost": 1.67,
+          "tokens": 37923,
+          "steps": 78,
+          "value": 34.31,
+          "rank": 38
+        },
+        {
+          "officialRank": 18,
+          "model": "Gemini 4 Hydrogen High",
+          "score": 57.3,
+          "cost": 4.57,
+          "tokens": 113807,
+          "steps": 77,
+          "value": 12.54,
+          "rank": 59
+        },
+        {
+          "officialRank": 19,
+          "model": "Opus 5.5 Extra High",
+          "score": 56.7,
+          "cost": 6.54,
+          "tokens": 104901,
+          "steps": 95,
+          "value": 8.67,
+          "rank": 69
+        },
+        {
+          "officialRank": 20,
+          "model": "Fable 5.2 High",
+          "score": 56.5,
+          "cost": 10.51,
+          "tokens": 108213,
+          "steps": 77,
+          "value": 5.38,
+          "rank": 86
+        },
+        {
+          "officialRank": 21,
+          "model": "GPT-6.3 Astra Medium",
+          "score": 56.5,
+          "cost": 1.86,
+          "tokens": 7355,
+          "steps": 37,
+          "value": 30.38,
+          "rank": 41
+        },
+        {
+          "officialRank": 22,
+          "model": "Gemini 4 Argon High",
+          "score": 56.5,
+          "cost": 9.14,
+          "tokens": 135038,
+          "steps": 118,
+          "value": 6.18,
+          "rank": 81
+        },
+        {
+          "officialRank": 23,
+          "model": "Gemini 4 Argon Medium",
+          "score": 55.8,
+          "cost": 7.64,
+          "tokens": 128231,
+          "steps": 101,
+          "value": 7.3,
+          "rank": 76
+        },
+        {
+          "officialRank": 24,
+          "model": "Gemini 4 Carbon Low",
+          "score": 55.0,
+          "cost": 8.64,
+          "tokens": 48526,
+          "steps": 127,
+          "value": 6.37,
+          "rank": 79
+        },
+        {
+          "officialRank": 25,
+          "model": "GPT-6.1 Terra Max",
+          "score": 54.6,
+          "cost": 1.56,
+          "tokens": 61488,
+          "steps": 163,
+          "value": 35.0,
+          "rank": 37
+        },
+        {
+          "officialRank": 26,
+          "model": "Opus 5.5 High",
+          "score": 54.5,
+          "cost": 3.87,
+          "tokens": 56162,
+          "steps": 64,
+          "value": 14.08,
+          "rank": 58
+        },
+        {
+          "officialRank": 27,
+          "model": "Sonnet 5.5 Max",
+          "score": 54.4,
+          "cost": 8.63,
+          "tokens": 342273,
+          "steps": 199,
+          "value": 6.3,
+          "rank": 80
+        },
+        {
+          "officialRank": 28,
+          "model": "Fable 5.2 Medium",
+          "score": 54.2,
+          "cost": 5.01,
+          "tokens": 47678,
+          "steps": 40,
+          "value": 10.82,
+          "rank": 64
+        },
+        {
+          "officialRank": 29,
+          "model": "GPT-6.2 Sol Extra High",
+          "score": 53.8,
+          "cost": 1.23,
+          "tokens": 24471,
+          "steps": 54,
+          "value": 43.74,
+          "rank": 32
+        },
+        {
+          "officialRank": 30,
+          "model": "Fable 5.2 Low",
+          "score": 53.4,
+          "cost": 4.26,
+          "tokens": 40384,
+          "steps": 34,
+          "value": 12.54,
+          "rank": 60
+        },
+        {
+          "officialRank": 31,
+          "model": "GPT-6.2 Sol High",
+          "score": 53.0,
+          "cost": 1.06,
+          "tokens": 20196,
+          "steps": 52,
+          "value": 50.0,
+          "rank": 30
+        },
+        {
+          "officialRank": 32,
+          "model": "GPT-6.2 Sol Medium",
+          "score": 50.5,
+          "cost": 0.79,
+          "tokens": 14394,
+          "steps": 46,
+          "value": 63.92,
+          "rank": 24
+        },
+        {
+          "officialRank": 33,
+          "model": "Opus 5.5 Medium",
+          "score": 50.0,
+          "cost": 2.85,
+          "tokens": 39736,
+          "steps": 52,
+          "value": 17.54,
+          "rank": 50
+        },
+        {
+          "officialRank": 34,
+          "model": "Sonnet 5.5 Extra High",
+          "score": 49.9,
+          "cost": 3.13,
+          "tokens": 112299,
+          "steps": 87,
+          "value": 15.94,
+          "rank": 52
+        },
+        {
+          "officialRank": 35,
+          "model": "GPT-6.1 Terra Extra High",
+          "score": 49.4,
+          "cost": 0.78,
+          "tokens": 25362,
+          "steps": 68,
+          "value": 63.33,
+          "rank": 25
+        },
+        {
+          "officialRank": 36,
+          "model": "Grok 4.7 Extra High",
+          "score": 48.6,
+          "cost": 10.19,
+          "tokens": 90268,
+          "steps": 110,
+          "value": 4.77,
+          "rank": 88
+        },
+        {
+          "officialRank": 37,
+          "model": "Haiku 5.5 Max",
+          "score": 48.4,
+          "cost": 1.14,
+          "tokens": 344890,
+          "steps": 166,
+          "value": 42.46,
+          "rank": 33
+        },
+        {
+          "officialRank": 38,
+          "model": "Gemini 4 Argon Low",
+          "score": 47.9,
+          "cost": 7.96,
+          "tokens": 40541,
+          "steps": 121,
+          "value": 6.02,
+          "rank": 83
+        },
+        {
+          "officialRank": 39,
+          "model": "Muse Ember 1.1 Max",
+          "score": 47.1,
+          "cost": 0.06,
+          "tokens": 54930,
+          "steps": 112,
+          "value": 785,
+          "rank": 5
+        },
+        {
+          "officialRank": 40,
+          "model": "GPT-6.1 Terra High",
+          "score": 46.7,
+          "cost": 0.55,
+          "tokens": 16969,
+          "steps": 52,
+          "value": 84.91,
+          "rank": 20
+        },
+        {
+          "officialRank": 41,
+          "model": "Gemini 4 Hydrogen Medium",
+          "score": 46.4,
+          "cost": 1.28,
+          "tokens": 43606,
+          "steps": 45,
+          "value": 36.25,
+          "rank": 35
+        },
+        {
+          "officialRank": 42,
+          "model": "Muse Ember 1.1 Extra High",
+          "score": 46.2,
+          "cost": 0.05,
+          "tokens": 45276,
+          "steps": 98,
+          "value": 924,
+          "rank": 4
+        },
+        {
+          "officialRank": 43,
+          "model": "Grok 4.7 High",
+          "score": 46.0,
+          "cost": 6.88,
+          "tokens": 65850,
+          "steps": 84,
+          "value": 6.69,
+          "rank": 78
+        },
+        {
+          "officialRank": 44,
+          "model": "Muse Ember 1.1 High",
+          "score": 45.8,
+          "cost": 0.04,
+          "tokens": 36704,
+          "steps": 87,
+          "value": 1145,
+          "rank": 3
+        },
+        {
+          "officialRank": 45,
+          "model": "GPT-6.2 Astra Low",
+          "score": 45.7,
+          "cost": 1.57,
+          "tokens": 5407,
+          "steps": 43,
+          "value": 29.11,
+          "rank": 43
+        },
+        {
+          "officialRank": 46,
+          "model": "Gemini 4 Neon Low",
+          "score": 45.5,
+          "cost": 1.26,
+          "tokens": 19580,
+          "steps": 26,
+          "value": 36.11,
+          "rank": 36
+        },
+        {
+          "officialRank": 47,
+          "model": "GPT-6.1 Sol Max",
+          "score": 45.2,
+          "cost": 1.13,
+          "tokens": 26786,
+          "steps": 38,
+          "value": 40.0,
+          "rank": 34
+        },
+        {
+          "officialRank": 48,
+          "model": "Haiku 5.5 Extra High",
+          "score": 45.2,
+          "cost": 0.56,
+          "tokens": 149314,
+          "steps": 94,
+          "value": 80.71,
+          "rank": 22
+        },
+        {
+          "officialRank": 49,
+          "model": "GPT-6.3 Astra Low",
+          "score": 44.5,
+          "cost": 0.71,
+          "tokens": 2948,
+          "steps": 33,
+          "value": 62.68,
+          "rank": 26
+        },
+        {
+          "officialRank": 50,
+          "model": "Grok 4.6 Extra High",
+          "score": 44.3,
+          "cost": 5.26,
+          "tokens": 58554,
+          "steps": 62,
+          "value": 8.42,
+          "rank": 71
+        },
+        {
+          "officialRank": 51,
+          "model": "Sonnet 5.5 High",
+          "score": 43.8,
+          "cost": 1.41,
+          "tokens": 43088,
+          "steps": 48,
+          "value": 31.06,
+          "rank": 39
+        },
+        {
+          "officialRank": 52,
+          "model": "GPT-6.1 Terra Medium",
+          "score": 43.6,
+          "cost": 0.37,
+          "tokens": 11023,
+          "steps": 39,
+          "value": 118,
+          "rank": 16
+        },
+        {
+          "officialRank": 53,
+          "model": "Opus 5.5 Low",
+          "score": 42.7,
+          "cost": 1.43,
+          "tokens": 19497,
+          "steps": 32,
+          "value": 29.86,
+          "rank": 42
+        },
+        {
+          "officialRank": 54,
+          "model": "Grok 4.7 Medium",
+          "score": 42.5,
+          "cost": 5.52,
+          "tokens": 41173,
+          "steps": 70,
+          "value": 7.7,
+          "rank": 74
+        },
+        {
+          "officialRank": 55,
+          "model": "Muse Ember 1.1 Medium",
+          "score": 42.5,
+          "cost": 0.03,
+          "tokens": 28416,
+          "steps": 72,
+          "value": 1417,
+          "rank": 2
+        },
+        {
+          "officialRank": 56,
+          "model": "GPT-6.1 Sol Extra High",
+          "score": 42.1,
+          "cost": 0.86,
+          "tokens": 16963,
+          "steps": 36,
+          "value": 48.95,
+          "rank": 31
+        },
+        {
+          "officialRank": 57,
+          "model": "Muse Spark 1.3 Max",
+          "score": 41.9,
+          "cost": 2.89,
+          "tokens": 56572,
+          "steps": 113,
+          "value": 14.5,
+          "rank": 57
+        },
+        {
+          "officialRank": 58,
+          "model": "GPT-6.1 Sol High",
+          "score": 41.6,
+          "cost": 0.82,
+          "tokens": 15429,
+          "steps": 35,
+          "value": 50.73,
+          "rank": 29
+        },
+        {
+          "officialRank": 59,
+          "model": "GPT-6.1 Sol Medium",
+          "score": 41.4,
+          "cost": 0.69,
+          "tokens": 11878,
+          "steps": 38,
+          "value": 60.0,
+          "rank": 27
+        },
+        {
+          "officialRank": 60,
+          "model": "Grok 4.6 High",
+          "score": 41.3,
+          "cost": 4.28,
+          "tokens": 46330,
+          "steps": 52,
+          "value": 9.65,
+          "rank": 68
+        },
+        {
+          "officialRank": 61,
+          "model": "GPT-5.6 Sol Max",
+          "score": 40.9,
+          "cost": 7.6,
+          "tokens": 40466,
+          "steps": 100,
+          "value": 5.38,
+          "rank": 85
+        },
+        {
+          "officialRank": 62,
+          "model": "Grok 4.6 Medium",
+          "score": 38.9,
+          "cost": 2.59,
+          "tokens": 26374,
+          "steps": 40,
+          "value": 15.02,
+          "rank": 53
+        },
+        {
+          "officialRank": 63,
+          "model": "Muse Ember 1.1 Low",
+          "score": 38.6,
+          "cost": 0.02,
+          "tokens": 20240,
+          "steps": 57,
+          "value": 1930,
+          "rank": 1
+        },
+        {
+          "officialRank": 64,
+          "model": "GPT-6.2 Sol Low",
+          "score": 38.4,
+          "cost": 0.36,
+          "tokens": 5498,
+          "steps": 44,
+          "value": 107,
+          "rank": 17
+        },
+        {
+          "officialRank": 65,
+          "model": "Haiku 5.5 High",
+          "score": 37.5,
+          "cost": 0.31,
+          "tokens": 77196,
+          "steps": 61,
+          "value": 121,
+          "rank": 15
+        },
+        {
+          "officialRank": 66,
+          "model": "GPT-5.6 Sol Extra High",
+          "score": 37.4,
+          "cost": 4.32,
+          "tokens": 23921,
+          "steps": 58,
+          "value": 8.66,
+          "rank": 70
+        },
+        {
+          "officialRank": 67,
+          "model": "GPT-6.1 Sol Low",
+          "score": 36.7,
+          "cost": 0.43,
+          "tokens": 6377,
+          "steps": 34,
+          "value": 85.35,
+          "rank": 19
+        },
+        {
+          "officialRank": 68,
+          "model": "GPT-6.1 Terra Low",
+          "score": 34.9,
+          "cost": 0.17,
+          "tokens": 4826,
+          "steps": 23,
+          "value": 205,
+          "rank": 12
+        },
+        {
+          "officialRank": 69,
+          "model": "Muse Spark 1.3 Extra High",
+          "score": 34.6,
+          "cost": 2.33,
+          "tokens": 47142,
+          "steps": 96,
+          "value": 14.85,
+          "rank": 54
+        },
+        {
+          "officialRank": 70,
+          "model": "Sonnet 5.5 Medium",
+          "score": 34.3,
+          "cost": 0.63,
+          "tokens": 19144,
+          "steps": 26,
+          "value": 54.44,
+          "rank": 28
+        },
+        {
+          "officialRank": 71,
+          "model": "Haiku 5.5 Medium",
+          "score": 34.2,
+          "cost": 0.17,
+          "tokens": 43441,
+          "steps": 41,
+          "value": 201,
+          "rank": 13
+        },
+        {
+          "officialRank": 72,
+          "model": "GPT-5.6 Sol High",
+          "score": 33.2,
+          "cost": 3.0,
+          "tokens": 16319,
+          "steps": 44,
+          "value": 11.07,
+          "rank": 63
+        },
+        {
+          "officialRank": 73,
+          "model": "Grok 4.6 Low",
+          "score": 33.1,
+          "cost": 1.76,
+          "tokens": 16863,
+          "steps": 33,
+          "value": 18.81,
+          "rank": 46
+        },
+        {
+          "officialRank": 74,
+          "model": "GPT-6 Luna Max",
+          "score": 32.8,
+          "cost": 0.15,
+          "tokens": 71153,
+          "steps": 75,
+          "value": 219,
+          "rank": 11
+        },
+        {
+          "officialRank": 75,
+          "model": "GPT-6.1 Terra None",
+          "score": 32.5,
+          "cost": 0.39,
+          "tokens": 7070,
+          "steps": 54,
+          "value": 83.33,
+          "rank": 21
+        },
+        {
+          "officialRank": 76,
+          "model": "Muse Spark 1.3 High",
+          "score": 32.1,
+          "cost": 1.97,
+          "tokens": 36562,
+          "steps": 85,
+          "value": 16.29,
+          "rank": 51
+        },
+        {
+          "officialRank": 77,
+          "model": "Sonnet 5.5 Low",
+          "score": 31.8,
+          "cost": 0.44,
+          "tokens": 13798,
+          "steps": 21,
+          "value": 72.27,
+          "rank": 23
+        },
+        {
+          "officialRank": 78,
+          "model": "Grok 4.7 Low",
+          "score": 31.5,
+          "cost": 2.73,
+          "tokens": 14493,
+          "steps": 42,
+          "value": 11.54,
+          "rank": 62
+        },
+        {
+          "officialRank": 79,
+          "model": "Muse Spark 1.3 Medium",
+          "score": 31.3,
+          "cost": 1.75,
+          "tokens": 32034,
+          "steps": 77,
+          "value": 17.89,
+          "rank": 49
+        },
+        {
+          "officialRank": 80,
+          "model": "GPT-6 Luna Extra High",
+          "score": 31.0,
+          "cost": 0.11,
+          "tokens": 40859,
+          "steps": 62,
+          "value": 282,
+          "rank": 10
+        },
+        {
+          "officialRank": 81,
+          "model": "GPT-6 Luna High",
+          "score": 28.9,
+          "cost": 0.1,
+          "tokens": 33026,
+          "steps": 56,
+          "value": 289,
+          "rank": 9
+        },
+        {
+          "officialRank": 82,
+          "model": "GPT-5.6 Sol Medium",
+          "score": 28.7,
+          "cost": 1.97,
+          "tokens": 10554,
+          "steps": 34,
+          "value": 14.57,
+          "rank": 55
+        },
+        {
+          "officialRank": 83,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 348,
+          "rank": 8
+        },
+        {
+          "officialRank": 84,
+          "model": "Muse Spark 1.3 Low",
+          "score": 27.5,
+          "cost": 1.13,
+          "tokens": 20673,
+          "steps": 58,
+          "value": 24.34,
+          "rank": 44
+        },
+        {
+          "officialRank": 85,
+          "model": "GPT-6 Luna Medium",
+          "score": 25.5,
+          "cost": 0.07,
+          "tokens": 20108,
+          "steps": 46,
+          "value": 364,
+          "rank": 7
+        },
+        {
+          "officialRank": 86,
+          "model": "Gemini 4 Hydrogen Low",
+          "score": 23.9,
+          "cost": 0.28,
+          "tokens": 10497,
+          "steps": 22,
+          "value": 85.36,
+          "rank": 18
+        },
+        {
+          "officialRank": 87,
+          "model": "GPT-5.6 Sol Low",
+          "score": 23.0,
+          "cost": 0.98,
+          "tokens": 5206,
+          "steps": 22,
+          "value": 23.47,
+          "rank": 45
+        },
+        {
+          "officialRank": 88,
+          "model": "Muse Spark 1.3 Minimal",
+          "score": 21.3,
+          "cost": 0.69,
+          "tokens": 12789,
+          "steps": 42,
+          "value": 30.87,
+          "rank": 40
+        },
+        {
+          "officialRank": 89,
+          "model": "GPT-6 Luna Low",
+          "score": 15.6,
+          "cost": 0.02,
+          "tokens": 4638,
+          "steps": 22,
+          "value": 780,
+          "rank": 6
+        },
+        {
+          "officialRank": 90,
+          "model": "GPT-6 Luna None",
+          "score": 12.1,
+          "cost": 0.1,
+          "tokens": 8001,
+          "steps": 96,
+          "value": 121,
+          "rank": 14
+        }
+      ],
+      "images": [
+        {
+          "src": "data/editions/2026-12-17/images/cursorbench-og.png",
+          "caption": {
+            "zh": "CursorBench 4.1 官方页社交分享配图（12 月 17 日获取，与昨日相同；该图为示意图，具体名次以榜单数据为准）",
+            "en": "Official CursorBench 4.1 social image (fetched 17 December, same as yesterday; illustrative chart—refer to the board data for exact ranks)"
+          }
+        }
+      ]
+    }
+  },
+  "finance": {
+    "stock": {
+      "name": {
+        "zh": "小米集团-W",
+        "en": "Xiaomi Group-W"
+      },
+      "symbol": "01810.HK",
+      "currency": "HKD",
+      "price": 24.64,
+      "change": -0.46,
+      "changePercent": -1.83,
+      "prevClose": 25.1,
+      "open": 24.94,
+      "high": 24.94,
+      "low": 24.36,
+      "volume": 73791310,
+      "amount": 1818930267,
+      "asOf": "2026-12-16 16:08",
+      "summary": {
+        "zh": "港股上一个交易日（2026 年 12 月 16 日周三 16:08 收盘）报 24.640 港元，较前收 25.100 下跌 0.460 港元（-1.83%）；开盘 24.940，最高 24.940，最低 24.360，成交约 7,379 万股、18.2 亿港元。今天是周四，采集时港股尚未开盘，暂无新的日内行情。腾讯日 K 未标注 12 月 16 日有回购。数据来源：腾讯行情，并经新浪行情交叉核对。",
+        "en": "At the previous Hong Kong session close (16:08 on Wednesday, 16 December 2026) the stock was HK$24.640, down HK$0.460 (-1.83%) from the prior close of HK$25.100. It opened at 24.940, with a high of 24.940 and a low of 24.360; volume was about 73.79 million shares, or HK$1.82 billion. Today is Thursday and the Hong Kong market had not opened at collection time, so no new intraday quote is available. Tencent’s daily chart shows no buyback note for 16 December. Source: Tencent quotes, cross-checked with Sina quotes."
+      }
+    }
+  },
+  "parenting": {
+    "source": "https://www.newsmth.net/nForum/board/ChildEducation",
+    "sourceName": {
+      "zh": "水木社区·儿童教育版",
+      "en": "Newsmth ChildEducation board"
+    },
+    "asOf": "2026-12-17",
+    "board": "ChildEducation",
+    "summary": {
+      "zh": "今日第一页共 30 个主题，去掉置顶讨论指南、两条版务通知、一条合集帖和一条原帖已删除的主题后，按回复数精选讨论较充分的 8 个主题。「背完唐诗三百首啦」增至 124 层，仍居第一；「还有比我家娃书包更乱的么」增至 84 层，升至第二；12 月 16 日新发的「觉得老祖宗很对，用戒尺，这种情况太适合了」以 74 层排第三。昨日第二的「真是开眼了，竟有老师让小学生背pi的倍数！」已不在第一页。",
+      "en": "Today’s first page has 30 threads. After dropping the pinned discussion guide, two board moderation notices, a compilation thread and a thread whose original post was deleted, 8 well-discussed threads were picked by reply count. The thread about finishing the Three Hundred Tang Poems rose to 124 replies and remains first; the thread about a child’s messy schoolbag rose to 84 and is second; the thread posted on 16 December arguing for traditional strict discipline is third with 74 replies. Yesterday’s second-placed thread about a teacher asking pupils to memorize multiples of pi is no longer on the first page."
+    },
+    "posts": [
+      {
+        "title": {
+          "zh": "背完唐诗三百首啦",
+          "en": "We’ve finished memorizing the Three Hundred Tang Poems"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2598664",
+        "author": "iKC",
+        "postedAt": "2026-11-20",
+        "lastReplyAt": "2026-12-16",
+        "replies": 124,
+        "summary": {
+          "zh": "孩子背完了唐诗三百首，引发家长讨论，回复从昨日的 123 层增加到 124 层，仍是今日第一页回复最多的主题。",
+          "en": "A child has finished memorizing the Three Hundred Tang Poems, prompting discussion among parents; replies rose from 123 yesterday to 124, still the most on today’s first page."
+        }
+      },
+      {
+        "title": {
+          "zh": "还有比我家娃书包更乱的么",
+          "en": "Is there a messier schoolbag than my kid’s?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2601919",
+        "author": "redfoxzheng",
+        "postedAt": "2026-12-10",
+        "lastReplyAt": "2026-12-16",
+        "replies": 84,
+        "summary": {
+          "zh": "楼主晒出孩子乱糟糟的书包，家长们交流整理书包的办法，回复增至 84 层，升至今日第二。",
+          "en": "The poster shows a child’s messy schoolbag and parents share ways to keep bags organized; replies rose to 84, now second today."
+        }
+      },
+      {
+        "title": {
+          "zh": "觉得老祖宗很对，用戒尺，这种情况太适合了",
+          "en": "Our ancestors were right to use the ruler — this situation calls for it"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603440",
+        "author": "ScottJu",
+        "postedAt": "2026-12-16",
+        "lastReplyAt": "2026-12-16",
+        "replies": 74,
+        "summary": {
+          "zh": "12 月 16 日新发的讨论帖，楼主认为某些情况下传统的严厉管教有道理，引发关于体罚与管教方式的争论，已有 74 层跟帖。",
+          "en": "A discussion posted on 16 December in which the poster argues that traditional strict discipline is justified in some situations, sparking debate about corporal punishment and discipline; 74 replies."
+        }
+      },
+      {
+        "title": {
+          "zh": "真心求问究竟怎么样才能让一个调皮爱玩的孩子相对乖一些",
+          "en": "Sincerely asking: how can a lively, playful child become somewhat better behaved?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2602836",
+        "author": "climaxhell",
+        "postedAt": "2026-12-15",
+        "lastReplyAt": "2026-12-16",
+        "replies": 69,
+        "summary": {
+          "zh": "求助帖，楼主请教怎样让调皮爱玩的孩子相对乖一些，回复从昨日的 56 层增加到 69 层。",
+          "en": "A request for advice on how to help a lively, playful child become somewhat better behaved; replies rose from 56 yesterday to 69."
+        }
+      },
+      {
+        "title": {
+          "zh": "同事的孩子高一信息学联赛noip一等奖，求建议",
+          "en": "A colleague’s child won first prize in the NOIP informatics contest in senior one — advice wanted"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2601360",
+        "author": "luojq01",
+        "postedAt": "2026-12-06",
+        "lastReplyAt": "2026-12-16",
+        "replies": 54,
+        "summary": {
+          "zh": "楼主请教同事孩子高一获信息学联赛一等奖后的规划，回复从昨日的 53 层增加到 54 层。",
+          "en": "The poster asks for advice on planning after a colleague’s child won first prize in the NOIP informatics contest in the first year of senior high; replies rose from 53 yesterday to 54."
+        }
+      },
+      {
+        "title": {
+          "zh": "求问什么牌子型号的中性笔顺滑不断墨",
+          "en": "Which brand and model of gel pen writes smoothly without ink breaks?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2600230",
+        "author": "nkpurplesnow",
+        "postedAt": "2026-11-30",
+        "lastReplyAt": "2026-12-17",
+        "replies": 45,
+        "summary": {
+          "zh": "楼主为孩子征求书写顺滑、不断墨的中性笔推荐，跟帖交流各自的使用体验，现有 45 层跟帖。",
+          "en": "The poster asks for gel pen recommendations for a child that write smoothly without skipping; replies share hands-on experiences, 45 in total."
+        }
+      },
+      {
+        "title": {
+          "zh": "有绝对音准的一年级娃应该学习什么乐器？",
+          "en": "Which instrument should a first-grader with perfect pitch learn?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2601435",
+        "author": "toomany",
+        "postedAt": "2026-12-07",
+        "lastReplyAt": "2026-12-16",
+        "replies": 38,
+        "summary": {
+          "zh": "楼主为有绝对音准的一年级孩子请教乐器选择，回复与昨日相同，仍为 38 层。",
+          "en": "The poster asks which instrument a first-grader with perfect pitch should learn; replies are unchanged from yesterday at 38."
+        }
+      },
+      {
+        "title": {
+          "zh": "永远不承认自己错的人你们讨厌吗",
+          "en": "Do you dislike people who never admit they are wrong?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603029",
+        "author": "dreamfly85",
+        "postedAt": "2026-12-15",
+        "lastReplyAt": "2026-12-16",
+        "replies": 30,
+        "summary": {
+          "zh": "讨论是否讨厌从不承认错误的人，回复从昨日的 25 层增加到 30 层。",
+          "en": "A discussion about disliking people who never admit they are wrong; replies rose from 25 yesterday to 30."
+        }
+      }
+    ]
+  },
+  "todos": [
+    {
+      "text": {
+        "zh": "今日重心（去敏）：周四工作日，今日到期的重点是年底述职相关准备和团队知识库整理；同时继续推进语音合成接入、工具链研究等进行中的任务，并安排最新技术文章阅读、安全架构课程、通识思考工具和 AI 带读等持续学习事项。",
+        "en": "Today’s focus (sanitized): a Thursday workday, with year-end performance review preparation and tidying the team knowledge base due today, while continuing ongoing tasks such as text-to-speech integration and toolchain research, and keeping up ongoing learning such as reading recent technical articles, the security architecture course, general-knowledge thinking tools and AI-guided book reading."
+      },
+      "priority": "high"
+    }
+  ]
+}
