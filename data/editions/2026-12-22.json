@@ -1,0 +1,1703 @@
+{
+  "date": "2026-12-22",
+  "weather": {
+    "city": {
+      "zh": "北京",
+      "en": "Beijing"
+    },
+    "condition": {
+      "zh": "晴转多云（早间有雾）",
+      "en": "Sunny to Partly Cloudy (Morning Fog)"
+    },
+    "icon": "sunny",
+    "temp": "-8 ~ 3°C",
+    "feels": "体感 -9.7°C（08:27 实况 -6.0°C）",
+    "humidity": "78%",
+    "wind": {
+      "zh": "实况东北风 5.8 km/h（风力 1 级），阵风 5.8 km/h（1 级）；今日预报西风阵风 13.0 km/h（3 级）；当前无气象预警",
+      "en": "Now: NE 5.8 km/h (force 1), gusts 5.8 km/h (force 1); today's forecast W gusts 13.0 km/h (force 3); no active weather alerts"
+    },
+    "air": {
+      "zh": "良（08:00 中国 AQI 74，PM2.5 47，PM10 66，首要污染物 PM2.5）",
+      "en": "Moderate (08:00 China AQI 74, PM2.5 47, PM10 66, primary PM2.5)"
+    },
+    "sunrise": "07:33",
+    "sunset": "16:53",
+    "tip": {
+      "zh": "今日周二冬季中午跑日，早间有雾但白天转晴、无降水且风力温和，午间适合户外跑。重点提醒：周五（12/25，早健身日兼可选跑日）将迎 7 级西北大风（阵风 51.9 km/h）且最高仅 0°C，与户外跑冲突，建议本周可选跑安排在周四（12/24），周五早健身注意防风保暖。数据来源：中国天气/华风爱科。\n📅 未来7天：\n• 周二 12/22：晴转多云，-8~3°C，阵风 13.0 km/h（3 级），降水 0%，空气良；冬季中午跑日\n• 周三 12/23：多云，-4~5°C，阵风 18.5 km/h（3 级），降水 0%，空气优\n• 周四 12/24：阴，-7~2°C，阵风 14.8 km/h（3 级），降水 9%，空气良；推荐本周可选跑日\n• 周五 12/25：晴，-8~0°C，阵风 51.9 km/h（7 级大风），降水 0%，空气优；早健身日（大风冲突，不宜户外跑）\n• 周六 12/26：多云，-9~0°C，阵风 27.8 km/h（4 级），降水 1%，空气优\n• 周日 12/27：多云转晴，-7~1°C，阵风 22.2 km/h（4 级），降水 1%，空气优\n• 周一 12/28：晴，-8~3°C，阵风 24.1 km/h（4 级），降水 1%，空气优；早健身日",
+      "en": "Today (Tue) is a winter lunchtime run day—morning fog clears to sunshine with calm winds and zero precipitation, good for a midday run. Heads-up: Friday (12/25, morning gym & optional run day) brings force-7 NW gales (gusts 51.9 km/h) and a 0°C high, conflicting with outdoor running; schedule your optional run for Thursday (12/24) and bundle up Friday morning. Source: China Weather / Huafeng AccuWeather.\n📅 Next 7 Days:\n• Tue 12/22: Sunny to cloudy, -8~3°C, gusts 13.0 km/h (F3), precip 0%, air Moderate; winter midday run\n• Wed 12/23: Cloudy, -4~5°C, gusts 18.5 km/h (F3), precip 0%, air Good\n• Thu 12/24: Overcast, -7~2°C, gusts 14.8 km/h (F3), precip 9%, air Moderate; recommended optional run\n• Fri 12/25: Sunny, -8~0°C, gusts 51.9 km/h (F7 gale), precip 0%, air Good; morning gym (gale conflict, skip outdoor run)\n• Sat 12/26: Cloudy, -9~0°C, gusts 27.8 km/h (F4), precip 1%, air Good\n• Sun 12/27: Cloudy to sunny, -7~1°C, gusts 22.2 km/h (F4), precip 1%, air Good\n• Mon 12/28: Sunny, -8~3°C, gusts 24.1 km/h (F4), precip 1%, air Good; morning gym"
+    }
+  },
+  "aiTech": {
+    "openingSummary": {
+      "zh": {
+        "greeting": "小熊早上好！",
+        "lead": "今天最大的产品消息：Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6 并空降 CursorBench 官方第 5，OpenAI 同步推出 Voyager 科研计划（首发 GPT-Ada）与 GPT-6.2 Cyber。",
+        "important": {
+          "title": "重要消息",
+          "items": [
+            "Claude Opus 5.6（$4/$20）与 Sonnet 5.6（$2/$10）发布，1M 上下文、编码与 3D 视觉跃升；Claude Code 升至 v2.1.354。",
+            "CursorBench 4.1 新增 11 项（95→106）：Opus 5.6 Max（63.9%）空降官方第 5，Sonnet 5.6 与 Amazon Ergo 入榜。",
+            "OpenAI 推出 Voyager 计划及 GPT-Ada（助力物理难题），并发布安全模型 GPT-6.2 Cyber。",
+            "OpenClaw 稳定版 v2026.12.17（199 PR）上线 Web UI Side Chat，修复升级后 Gateway 重启旧版问题。"
+          ]
+        },
+        "sections": [
+          {
+            "title": "治理与算力",
+            "body": "Anthropic 复盘 14 天「AI 自我改进限速」试点；@thsottiaux 称 GPT-6.3 Astra 单周新增 TPM 已相当于去年整个 ChatGPT。"
+          },
+          {
+            "title": "产品与论文",
+            "body": "Hermes、DeepSeek Harness、codex、Cursor、Grok Bot 均无新稳定版；alphaXiv 新晋第 3 为《空间智能》综述。"
+          },
+          {
+            "title": "天气与金融",
+            "body": "今日周二北京晴冷温和适合午间跑；周五迎 7 级大风（51.9 km/h），建议可选跑放周四。小米收涨 1.98% 报 24.70 港元。"
+          }
+        ]
+      },
+      "en": {
+        "greeting": "Good morning!",
+        "lead": "Today's biggest product news: Anthropic and OpenAI traded major launches within 24 hours—Claude Opus 5.6 and Sonnet 5.6 debuted straight into #5 on CursorBench 4.1, while OpenAI unveiled its Voyager scientific program (starting with GPT-Ada) alongside GPT-6.2 Cyber.",
+        "important": {
+          "title": "Key Highlights",
+          "items": [
+            "Anthropic launched Claude Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) at unchanged pricing with 1M context and major gains in coding, 3D, and vision; Claude Code bumped to v2.1.354.",
+            "CursorBench 4.1 expanded from 95 to 106 entries: Opus 5.6 Max debuted at #5 overall (63.9%), joined by Sonnet 5.6 configs and Amazon Ergo.",
+            "OpenAI announced OpenAI Voyager with GPT-Ada (aiding physicists on decades-old M-theory problems) plus GPT-6.2 Cyber for autonomous vulnerability discovery and patching.",
+            "OpenClaw shipped stable v2026.12.17 (199 PRs), adding shared-context Side Chat in the Web UI and fixing Gateway updater restarts."
+          ]
+        },
+        "sections": [
+          {
+            "title": "Safety Governance & Infra",
+            "body": "Anthropic shared takeaways from its 14-day speed-limit pilot on AI self-improvement, while OpenAI's @thsottiaux reported unprecedented GPT-6.3 Astra demand—adding roughly last year's entire ChatGPT TPM in a single week."
+          },
+          {
+            "title": "Products & Papers",
+            "body": "Hermes Agent, DeepSeek Harness, codex, Cursor, and Grok Bot had no new stable releases vs. yesterday. On alphaXiv, Oxford/NUS's Spatial Intelligence handbook climbed to #3 behind OpenAI's BSD conjecture paper and continuous language generation."
+          },
+          {
+            "title": "Weather & Finance",
+            "body": "Calm, dry weather in Beijing today suits your Tuesday midday run, while Friday brings force-7 gales (51.9 km/h)—move your optional run to Thursday. Xiaomi (01810.HK) closed Monday up 1.98% at HK$24.70."
+          }
+        ]
+      }
+    },
+    "xPosts": [
+      {
+        "author": "Claude",
+        "handle": "@claudeai",
+        "time": "12-22 03:36（北京时间）",
+        "summary": {
+          "zh": "正式发布 Claude Opus 5.6（$4/$20 每百万 tokens）与 Claude Sonnet 5.6（$2/$10 每百万 tokens）：均支持 1M 上下文，在编码（FrontierCode 2.0 达 57.6%、Terminal-Bench 4.1 达 73.0%）、深度分析及 3D/视频空间设计上全面跃升，Sonnet 5.6 成为 claude.ai 免费版默认模型。",
+          "en": "Launched Claude Opus 5.6 ($4/$20 per Mtok) and Sonnet 5.6 ($2/$10 per Mtok) with 1M context, major gains in coding (57.6% FrontierCode 2.0, 73.0% Terminal-Bench 4.1), analysis, and 3D/spatial design; Sonnet 5.6 is now the Free-tier default on claude.ai."
+        },
+        "link": "https://x.com/claudeai/status/2135097185549070631",
+        "images": [
+          {
+            "src": "data/editions/2026-12-22/images/xpost-claude-5-6.jpg",
+            "caption": {
+              "zh": "Claude Opus 5.6 与 Sonnet 5.6 官方发布配图",
+              "en": "Claude Opus 5.6 & Sonnet 5.6 launch visual"
+            }
+          },
+          {
+            "src": "data/editions/2026-12-22/images/claude-5-6-benchmarks.svg",
+            "caption": {
+              "zh": "Claude Opus 5.6 官方基准评测对比图（Anthropic 12/21 数据）",
+              "en": "Claude Opus 5.6 official benchmarks (Anthropic, Dec 21)"
+            }
+          }
+        ]
+      },
+      {
+        "author": "OpenAI",
+        "handle": "@OpenAI",
+        "time": "12-21 22:08（北京时间）",
+        "summary": {
+          "zh": "宣布推出 OpenAI Voyager 计划，向企业与科研人员开放超越常规发布节奏的前沿模型能力以攻克长期难题，首发模型 GPT-Ada 已在芯片设计与理论物理等任务上展现突破。",
+          "en": "Unveiled OpenAI Voyager, giving researchers and companies access to frontier leaps for longstanding problems—starting with GPT-Ada for scientific discovery and complex silicon design."
+        },
+        "link": "https://x.com/OpenAI/status/2135014448427565210",
+        "images": [
+          {
+            "src": "data/editions/2026-12-22/images/xpost-voyager.jpg",
+            "caption": {
+              "zh": "OpenAI Voyager 计划发布封面",
+              "en": "OpenAI Voyager announcement cover"
+            }
+          }
+        ]
+      },
+      {
+        "author": "OpenAI",
+        "handle": "@OpenAI",
+        "time": "12-22 04:46（北京时间）",
+        "summary": {
+          "zh": "发布网络安全专用模型 GPT-6.2 Cyber，擅长在无源码情况下挖掘漏洞利用、编写修复补丁并在发布前对补丁进行红队验证，同时扩展 Daybreak Blue & Red 防御访问权限。",
+          "en": "Introduced GPT-6.2 Cyber—OpenAI's strongest model for finding exploits, writing patches, and red-teaming fixes before release, alongside expanded Daybreak Blue & Red access."
+        },
+        "link": "https://x.com/OpenAI/status/2135114759423078503",
+        "images": [
+          {
+            "src": "data/editions/2026-12-22/images/xpost-gpt62-cyber.jpg",
+            "caption": {
+              "zh": "GPT-6.2 Cyber 官方发布配图",
+              "en": "GPT-6.2 Cyber announcement visual"
+            }
+          }
+        ]
+      },
+      {
+        "author": "Anthropic",
+        "handle": "@AnthropicAI",
+        "time": "12-22 08:01（北京时间）",
+        "summary": {
+          "zh": "公布「AI 自我改进限速」试点报告：在一个全新内部前沿模型上试行 14 天等待期，期间仅允许用于安全研究等工作、禁止用于训练更强模型，并公开经验供同行与政策制定者参考。",
+          "en": "Published lessons from piloting a 14-day speed limit on AI self-improvement, restricting a new internal frontier model to safety and non-capabilities work before using it to build stronger models."
+        },
+        "link": "https://x.com/AnthropicAI/status/2135163825662177436",
+        "images": []
+      },
+      {
+        "author": "Thibault Sottiaux",
+        "handle": "@thsottiaux",
+        "time": "12-21 15:38（北京时间）",
+        "summary": {
+          "zh": "透露 GPT-6.3 Astra 上线后需求增速前所未有，基础设施团队在短短一周内新增的 TPM 吞吐容量已大致相当于去年整个 ChatGPT 的处理总量。",
+          "en": "Shared that demand for GPT-6.3 Astra is growing faster than anything he has seen, with OpenAI infra adding roughly as much TPM in a single week as all of ChatGPT handled last year."
+        },
+        "link": "https://x.com/thsottiaux/status/2134916389551132815",
+        "images": []
+      },
+      {
+        "author": "Google DeepMind",
+        "handle": "@GoogleDeepMind",
+        "time": "12-21 22:11（北京时间）",
+        "summary": {
+          "zh": "分享科研一线案例：科学家正通过 Antigravity 中的 Gemini 模型加速癌症疫苗研究、追踪海洋野生动物，并成功提速了 10 个最高引用开源仿真工具中的 9 个。",
+          "en": "Highlighted scientists using Gemini models in Antigravity for cancer vaccine research, ocean wildlife tracking, and speeding up 9 of the 10 most-cited open-source simulation tools."
+        },
+        "link": "https://x.com/GoogleDeepMind/status/2135015329130844295",
+        "images": [
+          {
+            "src": "data/editions/2026-12-22/images/xpost-deepmind-antigravity.jpg",
+            "caption": {
+              "zh": "Gemini in Antigravity 科研应用案例",
+              "en": "Gemini in Antigravity science showcase"
+            }
+          }
+        ]
+      }
+    ],
+    "engBlogs": [
+      {
+        "source": {
+          "zh": "Anthropic 官方博客",
+          "en": "Anthropic News"
+        },
+        "title": {
+          "zh": "发布 Claude Opus 5.6 与 Claude Sonnet 5.6",
+          "en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+        },
+        "summary": {
+          "zh": "详解 5.6 双模型在编码、长周期 Agent 执行、视觉与 3D 空间建模上的升级，公布 FrontierCode 2.0（57.6%）、Terminal-Bench 4.1（73.0%）与 AA 指数（65）等基准成绩，以及 Claude Duet 与 Claude 3D Builds 落地进展。",
+          "en": "Details the coding, long-horizon agent, and 3D/vision upgrades in Opus 5.6 and Sonnet 5.6, with official benchmarks (57.6% FrontierCode 2.0, 73.0% Terminal-Bench 4.1, 65 AA Index), unchanged pricing, and Claude 3D Builds."
+        },
+        "link": "https://www.anthropic.com/news/claude-opus-5-6"
+      },
+      {
+        "source": {
+          "zh": "OpenAI 研究博客",
+          "en": "OpenAI Research"
+        },
+        "title": {
+          "zh": "GPT-Ada 助力物理学家在数十年难题上取得进展",
+          "en": "GPT-Ada helps physicists make progress on decades-old problems"
+        },
+        "summary": {
+          "zh": "展示 OpenAI Voyager 计划首发模型 GPT-Ada 的两篇物理学预印本成果，其中一项工作在 M 理论框架下合成了迄今最简洁的加速膨胀宇宙模型，验证前沿推理模型在理论科学中的协同价值。",
+          "en": "Presents two physics preprints using GPT-Ada (the first OpenAI Voyager model), including synthesizing the simplest model yet of an accelerating universe in M-theory."
+        },
+        "link": "https://openai.com/index/gpt-ada-physics"
+      },
+      {
+        "source": {
+          "zh": "OpenAI 安全与工程",
+          "en": "OpenAI Security"
+        },
+        "title": {
+          "zh": "推出 GPT-6.2 Cyber 与 Daybreak 网络安全关键模型",
+          "en": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak"
+        },
+        "summary": {
+          "zh": "介绍面向自主网络安全研究的专用模型 GPT-6.2 Cyber，支持在无源码条件下完成漏洞复现、补丁生成与自我红队检验，并面向防御者放宽三款通用前沿模型在零日修复场景的拒答限制。",
+          "en": "Introduces GPT-6.2 Cyber for autonomous exploit discovery, patching, and patch red-teaming even without source code, plus lower-refusal cybersecurity access in Daybreak."
+        },
+        "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      {
+        "source": {
+          "zh": "Anthropic 安全治理",
+          "en": "Anthropic Policy"
+        },
+        "title": {
+          "zh": "试行 AI 自我改进「限速机制」的实践总结",
+          "en": "Piloting a speed limit on AI self-improvement"
+        },
+        "summary": {
+          "zh": "复盘 Anthropic 首次 14 天等待期试点：在新前沿模型到位后先专供安全评估、暂不投入能力研发，以在 AI 深度参与自身迭代时保留人类在环的可控余量。",
+          "en": "Reviews Anthropic's first 14-day waiting period pilot—using a new frontier model exclusively for safety before capabilities R&D—to keep humans in the loop as AI accelerates its own development."
+        },
+        "link": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      }
+    ],
+    "alphaxivTop3": [
+      {
+        "rank": 1,
+        "title": {
+          "zh": "有理数域椭圆曲线的 Birch and Swinnerton-Dyer 猜想",
+          "en": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q"
+        },
+        "authors": {
+          "zh": "OpenAI",
+          "en": "OpenAI"
+        },
+        "summary": {
+          "zh": "探讨有理数域上椭圆曲线独立有理点个数与 L 函数在 s=1 处零点阶数相等的核心秩猜想，alphaXiv 浏览量已攀升至 56.8 万，持续蝉联榜首。",
+          "en": "Examines the core rank conjecture linking independent rational points on elliptic curves over Q to the order of vanishing of their L-function at s=1; now at 568k views on alphaXiv."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      },
+      {
+        "rank": 2,
+        "title": {
+          "zh": "超越离散词元：语言生成的连续空间视角",
+          "en": "Beyond the Words: A Continuous View of Language Generation"
+        },
+        "authors": {
+          "zh": "UPenn、KAIST（Sophia Tang 等）",
+          "en": "UPenn, KAIST (Sophia Tang et al.)"
+        },
+        "summary": {
+          "zh": "系统综述连续空间语言生成范式，解析其如何实现并行文本生成、全局奖励引导以及更快的少步推理语言模型。",
+          "en": "Surveys continuous-space language generation and how it enables parallel text generation, global reward guidance, and faster few-step language models."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.beyond-the-words"
+      },
+      {
+        "rank": 3,
+        "title": {
+          "zh": "空间智能：基础、架构、方法论、应用与挑战",
+          "en": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
+        },
+        "authors": {
+          "zh": "Oxford、NUS（Shengqiong Wu、Yu Zhao、Heng Ji）",
+          "en": "Oxford, NUS (Shengqiong Wu, Yu Zhao, Heng Ji)"
+        },
+        "summary": {
+          "zh": "今日新晋 TOP 3 的系统性空间 AI 手册，为跨学科研究者建立统一图谱，打通感知、推理、生成与具身行动等核心环节。",
+          "en": "New to the Top 3 today: a comprehensive spatial AI handbook offering a shared map connecting perception, reasoning, generation, and embodied action."
+        },
+        "link": "https://www.alphaxiv.org/abs/2612.31362"
+      }
+    ]
+  },
+  "aiProducts": {
+    "items": [
+      {
+        "name": "Hermes Agent",
+        "tag": "update",
+        "summary": {
+          "zh": "较昨日无更新（稳定版仍为 v1.0.8，仅常规 canary 构建）。",
+          "en": "No stable updates since yesterday (stable remains v1.0.8; routine canary builds only)."
+        },
+        "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
+      },
+      {
+        "name": "OpenClaw",
+        "tag": "release",
+        "summary": {
+          "zh": "发布稳定版 v2026.12.17（npm latest 由 2026.12.16 升至 2026.12.17，合入 199 个 PR、39 次直接提交、85 位贡献者）：Web UI 新增带共享对话历史与完整编辑器的 Side Chat 侧边对话（选中文本即可提问且不打断主对话草稿），修复私有 npm 安装器升级后 Gateway 仍按旧版重启的问题，并提升消息投递与模型设置稳定性。",
+          "en": "Released stable v2026.12.17 (npm latest 2026.12.16 → 2026.12.17; 199 PRs, 39 direct commits, 85 contributors): adds Web UI Side Chat with shared history and a full composer without interrupting the main draft, fixes Gateway restarting on old versions after private npm upgrades, and improves message delivery and model-settings reliability."
+        },
+        "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17"
+      },
+      {
+        "name": "DeepSeek Harness",
+        "tag": "update",
+        "summary": {
+          "zh": "较昨日无更新（最新仍为预发布版 v0.3.0-rc.4）。",
+          "en": "No updates since yesterday (latest remains pre-release v0.3.0-rc.4)."
+        },
+        "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4"
+      },
+      {
+        "name": "codex",
+        "tag": "update",
+        "summary": {
+          "zh": "较昨日无更新（npm latest 稳定版仍为 0.179.0）。",
+          "en": "No updates since yesterday (npm latest stable remains 0.179.0)."
+        },
+        "link": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+      },
+      {
+        "name": "Claude",
+        "tag": "release",
+        "summary": {
+          "zh": "发布 Claude Opus 5.6（1M 上下文，$4/$20 每百万 tokens，Fast 模式 $8/$40；FrontierCode 2.0 57.6%、Terminal-Bench 4.1 73.0%、AA 指数 65）与 Claude Sonnet 5.6（1M 上下文，$2/$10，成为 claude.ai 免费版默认模型），同步上线 Claude 3D Builds。Claude Code 同步发布 v2.1.354（npm latest 由 2.1.353 升级），默认切换至 5.6 双模型、effort 默认 medium 起步，并新增 Vertex Fast 模式（评测对比图见上方 X 动态）。",
+          "en": "Launched Claude Opus 5.6 (1M ctx, $4/$20 per Mtok, Fast mode $8/$40; 57.6% FrontierCode 2.0, 73.0% Terminal-Bench 4.1, 65 AA Index) and Sonnet 5.6 (1M ctx, $2/$10, new Free-tier default) alongside Claude 3D Builds. Claude Code shipped v2.1.354 (2.1.353 → 2.1.354), switching defaults to Opus/Sonnet 5.6 with medium default effort and Vertex Fast mode (see benchmark chart in X section above)."
+        },
+        "link": "https://www.anthropic.com/news/claude-opus-5-6"
+      },
+      {
+        "name": "Cursor",
+        "tag": "update",
+        "summary": {
+          "zh": "较昨日无更新，官方 changelog 最新仍是 12 月 7 日的「Multiplayer Agents Everywhere you Work」。",
+          "en": "No updates since yesterday; official changelog remains Dec 7's 'Multiplayer Agents Everywhere you Work'."
+        },
+        "link": "https://cursor.com/changelog"
+      },
+      {
+        "name": "Grok Bot",
+        "tag": "update",
+        "summary": {
+          "zh": "较昨日无更新，官方 changelog 最新仍是 12 月 20 日的「Point and Chat, app connecting, and bot computer」。",
+          "en": "No updates since yesterday; official changelog remains Dec 20's 'Point and Chat, app connecting, and bot computer'."
+        },
+        "link": "https://x.ai/changelog/bot"
+      }
+    ]
+  },
+  "models": {
+    "cursorBench": {
+      "source": "https://cursor.com/cursorbench",
+      "asOf": "2026-12-22",
+      "version": "CursorBench 4.1",
+      "changeKind": "updated",
+      "changeSummary": {
+        "zh": "较昨日新增 11 个配置（总计 95 → 106 项）：Anthropic 新发布的 Opus 5.6（5 档）与 Sonnet 5.6（5 档）以及 Amazon Ergo（第 53 名，46.6%）正式上榜。其中 Opus 5.6 Max 以 63.9%（$15.62）空降官方总榜第 5，Opus 5.6 High（61.0%，$3.25）与 Extra High（60.9%，$4.62）分列第 13、14；原第 5–10 名顺延一位，Gemini Hydrogen Extra High（61.4%）由第 10 跌至第 11 退出官方前十。性价比前 10 席位与得分不变（Muse Ember 1.1 系列包揽前五），官方位次因新模型入榜整体顺延 11 位。",
+        "en": "11 new entries added vs. yesterday (95 → 106 total): Anthropic's newly launched Opus 5.6 (5 configs), Sonnet 5.6 (5 configs), and Amazon Ergo (#53, 46.6%). Opus 5.6 Max debuted at #5 overall (63.9%, $15.62), with Opus 5.6 High (#13, 61.0%, $3.25) and Extra High (#14, 60.9%, $4.62); previous #5–#10 shifted down one spot, pushing Gemini Hydrogen Extra High (#10 → #11) out of the Official Top 10. Value Top 10 models and scores are unchanged (Muse Ember 1.1 sweeps #1–#5), with official ranks shifting down by 11."
+      },
+      "summary": {
+        "zh": "CursorBench 4.1 今日迎来 11 项新模型入榜：官方得分头部仍由 GPT-6.3 Astra Max（67.7%，$11.36）、Gemini Neon Extra High（65.4%，$10.67）与 GPT-6.2 Astra Max（65.2%，$8.12）领跑，新晋的 Opus 5.6 Max 以 63.9% 跻身第 5（Opus 5.6 High 仅 $3.25 即获 61.0%）；性价比（分/$）头部则继续由 Muse Ember 1.1 Low（1,930 分/$，38.6%/$0.02）与 Medium（1,416.67 分/$，42.5%/$0.03）领衔。",
+        "en": "CursorBench 4.1 added 11 models today: official score leaders remain GPT-6.3 Astra Max (67.7%, $11.36), Gemini Neon Extra High (65.4%, $10.67), and GPT-6.2 Astra Max (65.2%, $8.12), while newcomer Opus 5.6 Max entered at #5 (63.9%; Opus 5.6 High hits 61.0% at $3.25). Value (pts/$) is still led by Muse Ember 1.1 Low (1,930 pts/$, 38.6%/$0.02) and Medium (1,416.67 pts/$, 42.5%/$0.03)."
+      },
+      "leaderboard": [
+        {
+          "officialRank": 77,
+          "model": "Muse Ember 1.1 Low",
+          "score": 38.6,
+          "cost": 0.02,
+          "tokens": 20240,
+          "steps": 57,
+          "value": 1930,
+          "rank": 1
+        },
+        {
+          "officialRank": 69,
+          "model": "Muse Ember 1.1 Medium",
+          "score": 42.5,
+          "cost": 0.03,
+          "tokens": 28416,
+          "steps": 72,
+          "value": 1416.67,
+          "rank": 2
+        },
+        {
+          "officialRank": 57,
+          "model": "Muse Ember 1.1 High",
+          "score": 45.8,
+          "cost": 0.04,
+          "tokens": 36704,
+          "steps": 87,
+          "value": 1145,
+          "rank": 3
+        },
+        {
+          "officialRank": 55,
+          "model": "Muse Ember 1.1 Extra High",
+          "score": 46.2,
+          "cost": 0.05,
+          "tokens": 45276,
+          "steps": 98,
+          "value": 924,
+          "rank": 4
+        },
+        {
+          "officialRank": 51,
+          "model": "Muse Ember 1.1 Max",
+          "score": 47.1,
+          "cost": 0.06,
+          "tokens": 54930,
+          "steps": 112,
+          "value": 785,
+          "rank": 5
+        },
+        {
+          "officialRank": 105,
+          "model": "GPT-6 Luna Low",
+          "score": 15.6,
+          "cost": 0.02,
+          "tokens": 4638,
+          "steps": 22,
+          "value": 780,
+          "rank": 6
+        },
+        {
+          "officialRank": 100,
+          "model": "GPT-6 Luna Medium",
+          "score": 25.5,
+          "cost": 0.07,
+          "tokens": 20108,
+          "steps": 46,
+          "value": 364.29,
+          "rank": 7
+        },
+        {
+          "officialRank": 98,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 347.5,
+          "rank": 8
+        },
+        {
+          "officialRank": 96,
+          "model": "GPT-6 Luna High",
+          "score": 28.9,
+          "cost": 0.1,
+          "tokens": 33026,
+          "steps": 56,
+          "value": 289,
+          "rank": 9
+        },
+        {
+          "officialRank": 94,
+          "model": "GPT-6 Luna Extra High",
+          "score": 31,
+          "cost": 0.11,
+          "tokens": 40859,
+          "steps": 62,
+          "value": 281.82,
+          "rank": 10
+        }
+      ],
+      "officialLeaderboard": [
+        {
+          "officialRank": 1,
+          "model": "GPT-6.3 Astra Max",
+          "score": 67.7,
+          "cost": 11.36,
+          "tokens": 57249,
+          "steps": 86,
+          "value": 5.96,
+          "rank": 1
+        },
+        {
+          "officialRank": 2,
+          "model": "Gemini Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13,
+          "rank": 2
+        },
+        {
+          "officialRank": 3,
+          "model": "GPT-6.2 Astra Max",
+          "score": 65.2,
+          "cost": 8.12,
+          "tokens": 44536,
+          "steps": 80,
+          "value": 8.03,
+          "rank": 3
+        },
+        {
+          "officialRank": 4,
+          "model": "GPT-6.3 Astra Extra High",
+          "score": 64.4,
+          "cost": 6.49,
+          "tokens": 22159,
+          "steps": 60,
+          "value": 9.92,
+          "rank": 4
+        },
+        {
+          "officialRank": 5,
+          "model": "Opus 5.6 Max",
+          "score": 63.9,
+          "cost": 15.62,
+          "tokens": 281635,
+          "steps": 111,
+          "value": 4.09,
+          "rank": 5
+        },
+        {
+          "officialRank": 6,
+          "model": "Gemini Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74,
+          "rank": 6
+        },
+        {
+          "officialRank": 7,
+          "model": "GPT-6.2 Astra Extra High",
+          "score": 63.1,
+          "cost": 6.44,
+          "tokens": 30190,
+          "steps": 66,
+          "value": 9.8,
+          "rank": 7
+        },
+        {
+          "officialRank": 8,
+          "model": "GPT-6.2 Astra High",
+          "score": 62.8,
+          "cost": 5.36,
+          "tokens": 23886,
+          "steps": 61,
+          "value": 11.72,
+          "rank": 8
+        },
+        {
+          "officialRank": 9,
+          "model": "GPT-6.3 Astra High",
+          "score": 62.1,
+          "cost": 4.27,
+          "tokens": 15757,
+          "steps": 50,
+          "value": 14.54,
+          "rank": 9
+        },
+        {
+          "officialRank": 10,
+          "model": "Gemini Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22,
+          "rank": 10
+        }
+      ],
+      "snapshot": [
+        {
+          "officialRank": 1,
+          "model": "GPT-6.3 Astra Max",
+          "score": 67.7,
+          "cost": 11.36,
+          "tokens": 57249,
+          "steps": 86,
+          "value": 5.96
+        },
+        {
+          "officialRank": 2,
+          "model": "Gemini Neon Extra High",
+          "score": 65.4,
+          "cost": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "value": 6.13
+        },
+        {
+          "officialRank": 3,
+          "model": "GPT-6.2 Astra Max",
+          "score": 65.2,
+          "cost": 8.12,
+          "tokens": 44536,
+          "steps": 80,
+          "value": 8.03
+        },
+        {
+          "officialRank": 4,
+          "model": "GPT-6.3 Astra Extra High",
+          "score": 64.4,
+          "cost": 6.49,
+          "tokens": 22159,
+          "steps": 60,
+          "value": 9.92
+        },
+        {
+          "officialRank": 5,
+          "model": "Opus 5.6 Max",
+          "score": 63.9,
+          "cost": 15.62,
+          "tokens": 281635,
+          "steps": 111,
+          "value": 4.09
+        },
+        {
+          "officialRank": 6,
+          "model": "Gemini Neon High",
+          "score": 63.7,
+          "cost": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "value": 9.74
+        },
+        {
+          "officialRank": 7,
+          "model": "GPT-6.2 Astra Extra High",
+          "score": 63.1,
+          "cost": 6.44,
+          "tokens": 30190,
+          "steps": 66,
+          "value": 9.8
+        },
+        {
+          "officialRank": 8,
+          "model": "GPT-6.2 Astra High",
+          "score": 62.8,
+          "cost": 5.36,
+          "tokens": 23886,
+          "steps": 61,
+          "value": 11.72
+        },
+        {
+          "officialRank": 9,
+          "model": "GPT-6.3 Astra High",
+          "score": 62.1,
+          "cost": 4.27,
+          "tokens": 15757,
+          "steps": 50,
+          "value": 14.54
+        },
+        {
+          "officialRank": 10,
+          "model": "Gemini Carbon High",
+          "score": 61.5,
+          "cost": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "value": 7.22
+        },
+        {
+          "officialRank": 11,
+          "model": "Gemini Hydrogen Extra High",
+          "score": 61.4,
+          "cost": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "value": 7.59
+        },
+        {
+          "officialRank": 12,
+          "model": "Fable 5.2 Max",
+          "score": 61.3,
+          "cost": 48.11,
+          "tokens": 541003,
+          "steps": 295,
+          "value": 1.27
+        },
+        {
+          "officialRank": 13,
+          "model": "Opus 5.6 High",
+          "score": 61,
+          "cost": 3.25,
+          "tokens": 45108,
+          "steps": 24,
+          "value": 18.77
+        },
+        {
+          "officialRank": 14,
+          "model": "Opus 5.6 Extra High",
+          "score": 60.9,
+          "cost": 4.62,
+          "tokens": 69463,
+          "steps": 36,
+          "value": 13.18
+        },
+        {
+          "officialRank": 15,
+          "model": "Gemini Carbon Medium",
+          "score": 60.4,
+          "cost": 7.22,
+          "tokens": 103189,
+          "steps": 83,
+          "value": 8.37
+        },
+        {
+          "officialRank": 16,
+          "model": "Opus 5.6 Low",
+          "score": 58.9,
+          "cost": 2.27,
+          "tokens": 29529,
+          "steps": 17,
+          "value": 25.95
+        },
+        {
+          "officialRank": 17,
+          "model": "Sonnet 5.6 Max",
+          "score": 58.9,
+          "cost": 6.24,
+          "tokens": 206904,
+          "steps": 148,
+          "value": 9.44
+        },
+        {
+          "officialRank": 18,
+          "model": "Fable 5.2 Extra High",
+          "score": 58.8,
+          "cost": 17.84,
+          "tokens": 194918,
+          "steps": 122,
+          "value": 3.3
+        },
+        {
+          "officialRank": 19,
+          "model": "GPT-6.2 Astra Medium",
+          "score": 58.8,
+          "cost": 3.17,
+          "tokens": 13362,
+          "steps": 47,
+          "value": 18.55
+        },
+        {
+          "officialRank": 20,
+          "model": "Opus 5.6 Medium",
+          "score": 58.6,
+          "cost": 2.56,
+          "tokens": 33599,
+          "steps": 19,
+          "value": 22.89
+        },
+        {
+          "officialRank": 21,
+          "model": "Opus 5.5 Max",
+          "score": 58.1,
+          "cost": 11.88,
+          "tokens": 213070,
+          "steps": 144,
+          "value": 4.89
+        },
+        {
+          "officialRank": 22,
+          "model": "Gemini Neon Medium",
+          "score": 57.7,
+          "cost": 3.07,
+          "tokens": 47059,
+          "steps": 41,
+          "value": 18.79
+        },
+        {
+          "officialRank": 23,
+          "model": "Gemini Helium Extra High",
+          "score": 57.4,
+          "cost": 2.01,
+          "tokens": 78188,
+          "steps": 46,
+          "value": 28.56
+        },
+        {
+          "officialRank": 24,
+          "model": "GPT-6.2 Sol Max",
+          "score": 57.3,
+          "cost": 1.67,
+          "tokens": 37923,
+          "steps": 78,
+          "value": 34.31
+        },
+        {
+          "officialRank": 25,
+          "model": "Gemini Hydrogen High",
+          "score": 57.3,
+          "cost": 4.57,
+          "tokens": 113807,
+          "steps": 77,
+          "value": 12.54
+        },
+        {
+          "officialRank": 26,
+          "model": "Sonnet 5.6 Extra High",
+          "score": 57,
+          "cost": 2.57,
+          "tokens": 81730,
+          "steps": 59,
+          "value": 22.18
+        },
+        {
+          "officialRank": 27,
+          "model": "Opus 5.5 Extra High",
+          "score": 56.7,
+          "cost": 6.54,
+          "tokens": 104901,
+          "steps": 95,
+          "value": 8.67
+        },
+        {
+          "officialRank": 28,
+          "model": "Fable 5.2 High",
+          "score": 56.5,
+          "cost": 10.51,
+          "tokens": 108213,
+          "steps": 77,
+          "value": 5.38
+        },
+        {
+          "officialRank": 29,
+          "model": "GPT-6.3 Astra Medium",
+          "score": 56.5,
+          "cost": 1.86,
+          "tokens": 7355,
+          "steps": 37,
+          "value": 30.38
+        },
+        {
+          "officialRank": 30,
+          "model": "Gemini Argon High",
+          "score": 56.5,
+          "cost": 9.14,
+          "tokens": 135038,
+          "steps": 118,
+          "value": 6.18
+        },
+        {
+          "officialRank": 31,
+          "model": "Gemini Argon Medium",
+          "score": 55.8,
+          "cost": 7.64,
+          "tokens": 128231,
+          "steps": 101,
+          "value": 7.3
+        },
+        {
+          "officialRank": 32,
+          "model": "Gemini Carbon Low",
+          "score": 55,
+          "cost": 8.64,
+          "tokens": 48526,
+          "steps": 127,
+          "value": 6.37
+        },
+        {
+          "officialRank": 33,
+          "model": "Gemini Helium High",
+          "score": 54.7,
+          "cost": 2.04,
+          "tokens": 56819,
+          "steps": 46,
+          "value": 26.81
+        },
+        {
+          "officialRank": 34,
+          "model": "GPT-6.1 Terra Max",
+          "score": 54.6,
+          "cost": 1.56,
+          "tokens": 61488,
+          "steps": 163,
+          "value": 35
+        },
+        {
+          "officialRank": 35,
+          "model": "Opus 5.5 High",
+          "score": 54.5,
+          "cost": 3.87,
+          "tokens": 56162,
+          "steps": 64,
+          "value": 14.08
+        },
+        {
+          "officialRank": 36,
+          "model": "Sonnet 5.5 Max",
+          "score": 54.4,
+          "cost": 8.63,
+          "tokens": 342273,
+          "steps": 199,
+          "value": 6.3
+        },
+        {
+          "officialRank": 37,
+          "model": "Fable 5.2 Medium",
+          "score": 54.2,
+          "cost": 5.01,
+          "tokens": 47678,
+          "steps": 40,
+          "value": 10.82
+        },
+        {
+          "officialRank": 38,
+          "model": "GPT-6.2 Sol Extra High",
+          "score": 53.8,
+          "cost": 1.23,
+          "tokens": 24471,
+          "steps": 54,
+          "value": 43.74
+        },
+        {
+          "officialRank": 39,
+          "model": "Sonnet 5.6 High",
+          "score": 53.7,
+          "cost": 1.57,
+          "tokens": 46013,
+          "steps": 36,
+          "value": 34.2
+        },
+        {
+          "officialRank": 40,
+          "model": "Fable 5.2 Low",
+          "score": 53.4,
+          "cost": 4.26,
+          "tokens": 40384,
+          "steps": 34,
+          "value": 12.54
+        },
+        {
+          "officialRank": 41,
+          "model": "GPT-6.2 Sol High",
+          "score": 53,
+          "cost": 1.06,
+          "tokens": 20196,
+          "steps": 52,
+          "value": 50
+        },
+        {
+          "officialRank": 42,
+          "model": "Sonnet 5.6 Medium",
+          "score": 51.1,
+          "cost": 0.92,
+          "tokens": 25252,
+          "steps": 21,
+          "value": 55.54
+        },
+        {
+          "officialRank": 43,
+          "model": "GPT-6.2 Sol Medium",
+          "score": 50.5,
+          "cost": 0.79,
+          "tokens": 14394,
+          "steps": 46,
+          "value": 63.92
+        },
+        {
+          "officialRank": 44,
+          "model": "Opus 5.5 Medium",
+          "score": 50,
+          "cost": 2.85,
+          "tokens": 39736,
+          "steps": 52,
+          "value": 17.54
+        },
+        {
+          "officialRank": 45,
+          "model": "Sonnet 5.5 Extra High",
+          "score": 49.9,
+          "cost": 3.13,
+          "tokens": 112299,
+          "steps": 87,
+          "value": 15.94
+        },
+        {
+          "officialRank": 46,
+          "model": "GPT-6.1 Terra Extra High",
+          "score": 49.4,
+          "cost": 0.78,
+          "tokens": 25362,
+          "steps": 68,
+          "value": 63.33
+        },
+        {
+          "officialRank": 47,
+          "model": "Grok 4.7 Extra High",
+          "score": 48.6,
+          "cost": 10.19,
+          "tokens": 90268,
+          "steps": 110,
+          "value": 4.77
+        },
+        {
+          "officialRank": 48,
+          "model": "Sonnet 5.6 Low",
+          "score": 48.5,
+          "cost": 0.72,
+          "tokens": 19403,
+          "steps": 18,
+          "value": 67.36
+        },
+        {
+          "officialRank": 49,
+          "model": "Haiku 5.5 Max",
+          "score": 48.4,
+          "cost": 1.14,
+          "tokens": 344890,
+          "steps": 166,
+          "value": 42.46
+        },
+        {
+          "officialRank": 50,
+          "model": "Gemini Argon Low",
+          "score": 47.9,
+          "cost": 7.96,
+          "tokens": 40541,
+          "steps": 121,
+          "value": 6.02
+        },
+        {
+          "officialRank": 51,
+          "model": "Muse Ember 1.1 Max",
+          "score": 47.1,
+          "cost": 0.06,
+          "tokens": 54930,
+          "steps": 112,
+          "value": 785
+        },
+        {
+          "officialRank": 52,
+          "model": "GPT-6.1 Terra High",
+          "score": 46.7,
+          "cost": 0.55,
+          "tokens": 16969,
+          "steps": 52,
+          "value": 84.91
+        },
+        {
+          "officialRank": 53,
+          "model": "Amazon Ergo",
+          "score": 46.6,
+          "cost": 1.57,
+          "tokens": 102180,
+          "steps": 188,
+          "value": 29.68
+        },
+        {
+          "officialRank": 54,
+          "model": "Gemini Hydrogen Medium",
+          "score": 46.4,
+          "cost": 1.28,
+          "tokens": 43606,
+          "steps": 45,
+          "value": 36.25
+        },
+        {
+          "officialRank": 55,
+          "model": "Muse Ember 1.1 Extra High",
+          "score": 46.2,
+          "cost": 0.05,
+          "tokens": 45276,
+          "steps": 98,
+          "value": 924
+        },
+        {
+          "officialRank": 56,
+          "model": "Grok 4.7 High",
+          "score": 46,
+          "cost": 6.88,
+          "tokens": 65850,
+          "steps": 84,
+          "value": 6.69
+        },
+        {
+          "officialRank": 57,
+          "model": "Muse Ember 1.1 High",
+          "score": 45.8,
+          "cost": 0.04,
+          "tokens": 36704,
+          "steps": 87,
+          "value": 1145
+        },
+        {
+          "officialRank": 58,
+          "model": "GPT-6.2 Astra Low",
+          "score": 45.7,
+          "cost": 1.57,
+          "tokens": 5407,
+          "steps": 43,
+          "value": 29.11
+        },
+        {
+          "officialRank": 59,
+          "model": "Gemini Neon Low",
+          "score": 45.5,
+          "cost": 1.26,
+          "tokens": 19580,
+          "steps": 26,
+          "value": 36.11
+        },
+        {
+          "officialRank": 60,
+          "model": "Gemini Helium Medium",
+          "score": 45.3,
+          "cost": 0.78,
+          "tokens": 24094,
+          "steps": 29,
+          "value": 58.08
+        },
+        {
+          "officialRank": 61,
+          "model": "GPT-6.1 Sol Max",
+          "score": 45.2,
+          "cost": 1.13,
+          "tokens": 26786,
+          "steps": 38,
+          "value": 40
+        },
+        {
+          "officialRank": 62,
+          "model": "Haiku 5.5 Extra High",
+          "score": 45.2,
+          "cost": 0.56,
+          "tokens": 149314,
+          "steps": 94,
+          "value": 80.71
+        },
+        {
+          "officialRank": 63,
+          "model": "GPT-6.3 Astra Low",
+          "score": 44.5,
+          "cost": 0.71,
+          "tokens": 2948,
+          "steps": 33,
+          "value": 62.68
+        },
+        {
+          "officialRank": 64,
+          "model": "Grok 4.6 Extra High",
+          "score": 44.3,
+          "cost": 5.26,
+          "tokens": 58554,
+          "steps": 62,
+          "value": 8.42
+        },
+        {
+          "officialRank": 65,
+          "model": "Sonnet 5.5 High",
+          "score": 43.8,
+          "cost": 1.41,
+          "tokens": 43088,
+          "steps": 48,
+          "value": 31.06
+        },
+        {
+          "officialRank": 66,
+          "model": "GPT-6.1 Terra Medium",
+          "score": 43.6,
+          "cost": 0.37,
+          "tokens": 11023,
+          "steps": 39,
+          "value": 117.84
+        },
+        {
+          "officialRank": 67,
+          "model": "Opus 5.5 Low",
+          "score": 42.7,
+          "cost": 1.43,
+          "tokens": 19497,
+          "steps": 32,
+          "value": 29.86
+        },
+        {
+          "officialRank": 68,
+          "model": "Grok 4.7 Medium",
+          "score": 42.5,
+          "cost": 5.52,
+          "tokens": 41173,
+          "steps": 70,
+          "value": 7.7
+        },
+        {
+          "officialRank": 69,
+          "model": "Muse Ember 1.1 Medium",
+          "score": 42.5,
+          "cost": 0.03,
+          "tokens": 28416,
+          "steps": 72,
+          "value": 1416.67
+        },
+        {
+          "officialRank": 70,
+          "model": "GPT-6.1 Sol Extra High",
+          "score": 42.1,
+          "cost": 0.86,
+          "tokens": 16963,
+          "steps": 36,
+          "value": 48.95
+        },
+        {
+          "officialRank": 71,
+          "model": "Muse Spark 1.3 Max",
+          "score": 41.9,
+          "cost": 2.89,
+          "tokens": 56572,
+          "steps": 113,
+          "value": 14.5
+        },
+        {
+          "officialRank": 72,
+          "model": "GPT-6.1 Sol High",
+          "score": 41.6,
+          "cost": 0.82,
+          "tokens": 15429,
+          "steps": 35,
+          "value": 50.73
+        },
+        {
+          "officialRank": 73,
+          "model": "GPT-6.1 Sol Medium",
+          "score": 41.4,
+          "cost": 0.69,
+          "tokens": 11878,
+          "steps": 38,
+          "value": 60
+        },
+        {
+          "officialRank": 74,
+          "model": "Grok 4.6 High",
+          "score": 41.3,
+          "cost": 4.28,
+          "tokens": 46330,
+          "steps": 52,
+          "value": 9.65
+        },
+        {
+          "officialRank": 75,
+          "model": "GPT-5.6 Sol Max",
+          "score": 40.9,
+          "cost": 7.6,
+          "tokens": 40466,
+          "steps": 100,
+          "value": 5.38
+        },
+        {
+          "officialRank": 76,
+          "model": "Grok 4.6 Medium",
+          "score": 38.9,
+          "cost": 2.59,
+          "tokens": 26374,
+          "steps": 40,
+          "value": 15.02
+        },
+        {
+          "officialRank": 77,
+          "model": "Muse Ember 1.1 Low",
+          "score": 38.6,
+          "cost": 0.02,
+          "tokens": 20240,
+          "steps": 57,
+          "value": 1930
+        },
+        {
+          "officialRank": 78,
+          "model": "GPT-6.2 Sol Low",
+          "score": 38.4,
+          "cost": 0.36,
+          "tokens": 5498,
+          "steps": 44,
+          "value": 106.67
+        },
+        {
+          "officialRank": 79,
+          "model": "Haiku 5.5 High",
+          "score": 37.5,
+          "cost": 0.31,
+          "tokens": 77196,
+          "steps": 61,
+          "value": 120.97
+        },
+        {
+          "officialRank": 80,
+          "model": "GPT-5.6 Sol Extra High",
+          "score": 37.4,
+          "cost": 4.32,
+          "tokens": 23921,
+          "steps": 58,
+          "value": 8.66
+        },
+        {
+          "officialRank": 81,
+          "model": "GPT-6.1 Sol Low",
+          "score": 36.7,
+          "cost": 0.43,
+          "tokens": 6377,
+          "steps": 34,
+          "value": 85.35
+        },
+        {
+          "officialRank": 82,
+          "model": "GPT-6.1 Terra Low",
+          "score": 34.9,
+          "cost": 0.17,
+          "tokens": 4826,
+          "steps": 23,
+          "value": 205.29
+        },
+        {
+          "officialRank": 83,
+          "model": "Muse Spark 1.3 Extra High",
+          "score": 34.6,
+          "cost": 2.33,
+          "tokens": 47142,
+          "steps": 96,
+          "value": 14.85
+        },
+        {
+          "officialRank": 84,
+          "model": "Sonnet 5.5 Medium",
+          "score": 34.3,
+          "cost": 0.63,
+          "tokens": 19144,
+          "steps": 26,
+          "value": 54.44
+        },
+        {
+          "officialRank": 85,
+          "model": "Haiku 5.5 Medium",
+          "score": 34.2,
+          "cost": 0.17,
+          "tokens": 43441,
+          "steps": 41,
+          "value": 201.18
+        },
+        {
+          "officialRank": 86,
+          "model": "GPT-5.6 Sol High",
+          "score": 33.2,
+          "cost": 3,
+          "tokens": 16319,
+          "steps": 44,
+          "value": 11.07
+        },
+        {
+          "officialRank": 87,
+          "model": "Grok 4.6 Low",
+          "score": 33.1,
+          "cost": 1.76,
+          "tokens": 16863,
+          "steps": 33,
+          "value": 18.81
+        },
+        {
+          "officialRank": 88,
+          "model": "GPT-6 Luna Max",
+          "score": 32.8,
+          "cost": 0.15,
+          "tokens": 71153,
+          "steps": 75,
+          "value": 218.67
+        },
+        {
+          "officialRank": 89,
+          "model": "GPT-6.1 Terra None",
+          "score": 32.5,
+          "cost": 0.39,
+          "tokens": 7070,
+          "steps": 54,
+          "value": 83.33
+        },
+        {
+          "officialRank": 90,
+          "model": "Muse Spark 1.3 High",
+          "score": 32.1,
+          "cost": 1.97,
+          "tokens": 36562,
+          "steps": 85,
+          "value": 16.29
+        },
+        {
+          "officialRank": 91,
+          "model": "Sonnet 5.5 Low",
+          "score": 31.8,
+          "cost": 0.44,
+          "tokens": 13798,
+          "steps": 21,
+          "value": 72.27
+        },
+        {
+          "officialRank": 92,
+          "model": "Grok 4.7 Low",
+          "score": 31.5,
+          "cost": 2.73,
+          "tokens": 14493,
+          "steps": 42,
+          "value": 11.54
+        },
+        {
+          "officialRank": 93,
+          "model": "Muse Spark 1.3 Medium",
+          "score": 31.3,
+          "cost": 1.75,
+          "tokens": 32034,
+          "steps": 77,
+          "value": 17.89
+        },
+        {
+          "officialRank": 94,
+          "model": "GPT-6 Luna Extra High",
+          "score": 31,
+          "cost": 0.11,
+          "tokens": 40859,
+          "steps": 62,
+          "value": 281.82
+        },
+        {
+          "officialRank": 95,
+          "model": "Gemini Helium Low",
+          "score": 29,
+          "cost": 0.21,
+          "tokens": 7941,
+          "steps": 15,
+          "value": 138.1
+        },
+        {
+          "officialRank": 96,
+          "model": "GPT-6 Luna High",
+          "score": 28.9,
+          "cost": 0.1,
+          "tokens": 33026,
+          "steps": 56,
+          "value": 289
+        },
+        {
+          "officialRank": 97,
+          "model": "GPT-5.6 Sol Medium",
+          "score": 28.7,
+          "cost": 1.97,
+          "tokens": 10554,
+          "steps": 34,
+          "value": 14.57
+        },
+        {
+          "officialRank": 98,
+          "model": "Haiku 5.5 Low",
+          "score": 27.8,
+          "cost": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "value": 347.5
+        },
+        {
+          "officialRank": 99,
+          "model": "Muse Spark 1.3 Low",
+          "score": 27.5,
+          "cost": 1.13,
+          "tokens": 20673,
+          "steps": 58,
+          "value": 24.34
+        },
+        {
+          "officialRank": 100,
+          "model": "GPT-6 Luna Medium",
+          "score": 25.5,
+          "cost": 0.07,
+          "tokens": 20108,
+          "steps": 46,
+          "value": 364.29
+        },
+        {
+          "officialRank": 101,
+          "model": "Gemini Helium Minimal",
+          "score": 25.4,
+          "cost": 0.17,
+          "tokens": 6210,
+          "steps": 13,
+          "value": 149.41
+        },
+        {
+          "officialRank": 102,
+          "model": "Gemini Hydrogen Low",
+          "score": 23.9,
+          "cost": 0.28,
+          "tokens": 10497,
+          "steps": 22,
+          "value": 85.36
+        },
+        {
+          "officialRank": 103,
+          "model": "GPT-5.6 Sol Low",
+          "score": 23,
+          "cost": 0.98,
+          "tokens": 5206,
+          "steps": 22,
+          "value": 23.47
+        },
+        {
+          "officialRank": 104,
+          "model": "Muse Spark 1.3 Minimal",
+          "score": 21.3,
+          "cost": 0.69,
+          "tokens": 12789,
+          "steps": 42,
+          "value": 30.87
+        },
+        {
+          "officialRank": 105,
+          "model": "GPT-6 Luna Low",
+          "score": 15.6,
+          "cost": 0.02,
+          "tokens": 4638,
+          "steps": 22,
+          "value": 780
+        },
+        {
+          "officialRank": 106,
+          "model": "GPT-6 Luna None",
+          "score": 12.1,
+          "cost": 0.1,
+          "tokens": 8001,
+          "steps": 96,
+          "value": 121
+        }
+      ]
+    }
+  },
+  "finance": {
+    "stock": {
+      "name": {
+        "zh": "小米集团-W",
+        "en": "Xiaomi Group-W"
+      },
+      "symbol": "01810.HK",
+      "currency": "HKD",
+      "price": 24.7,
+      "change": 0.48,
+      "changePercent": 1.98,
+      "prevClose": 24.22,
+      "open": 24.26,
+      "high": 24.78,
+      "low": 24.26,
+      "volume": 105218376,
+      "asOf": "2026-12-21 16:08",
+      "summary": {
+        "zh": "周二港股 09:30 开盘前（截至 08:30 盘前），小米集团-W（01810.HK）最新收盘价为上一交易日 12 月 21 日（周一）的 24.700 港元，较前收（24.220 港元）上涨 0.480 港元（+1.98%），盘中低开高走、区间 24.260–24.780 港元，成交量约 1.05 亿股。",
+        "en": "Ahead of Tuesday's 09:30 HKEX open (as of 08:30 UTC+8), Xiaomi Group-W (01810.HK) stands at Monday Dec 21's close of HK$24.70 (+HK$0.48 / +1.98% vs. HK$24.22), trading range HK$24.26–24.78 on ~105.2M volume."
+      }
+    }
+  },
+  "parenting": {
+    "source": "https://www.newsmth.net/nForum/board/ChildEducation",
+    "sourceName": {
+      "zh": "水木社区 · 儿童教育版",
+      "en": "SMTH · Child Education"
+    },
+    "asOf": "2026-12-22",
+    "board": "ChildEducation",
+    "summary": {
+      "zh": "精选水木社区「儿童教育」版今日第一页高回复实质讨论 7 帖，话题涵盖古诗背诵积累、家庭沟通与情绪边界、校园霸凌应对、初中阶段投入取舍、教育资源与「富养」观念、低年级历史启蒙及初一零花钱标准。",
+      "en": "7 high-engagement threads selected from Page 1 of SMTH's Child Education board today, covering classical poetry memorization, family communication, handling school bullying, middle-school investment tradeoffs, parenting mindset, early history reading, and 7th-grade allowance."
+    },
+    "posts": [
+      {
+        "title": {
+          "zh": "背完唐诗三百首啦",
+          "en": "Finished memorizing 300 Tang Poems"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2598664",
+        "author": "iKC",
+        "postedAt": "2026-11-20",
+        "lastReplyAt": "2026-12-21",
+        "replies": 126,
+        "summary": {
+          "zh": "126 条热议：家长分享孩子完成《唐诗三百首》背诵的打卡经历，引发关于古诗积累节奏、理解与复习方法的热烈交流。",
+          "en": "126 replies: A parent celebrates their child finishing '300 Tang Poems', sparking lively discussion on pacing, comprehension, and retention methods."
+        }
+      },
+      {
+        "title": {
+          "zh": "永远不承认自己错的人你们讨厌吗",
+          "en": "How do you deal with people who never admit they're wrong?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603029",
+        "author": "dreamfly85",
+        "postedAt": "2026-12-15",
+        "lastReplyAt": "2026-12-21",
+        "replies": 92,
+        "summary": {
+          "zh": "92 条讨论：围绕家庭与育儿沟通中「拒绝认错」的相处摩擦展开，家长们交流如何调整沟通方式并避免将负面情绪传递给孩子。",
+          "en": "92 replies: Parents discuss friction with family members who never admit mistakes and how to protect healthy communication around children."
+        }
+      },
+      {
+        "title": {
+          "zh": "也谈一个我们班主任主导的校园霸凌现象",
+          "en": "Discussing a classroom bullying incident involving a homeroom teacher"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603679",
+        "author": "nancyzhou411",
+        "postedAt": "2026-12-17",
+        "lastReplyAt": "2026-12-19",
+        "replies": 65,
+        "summary": {
+          "zh": "65 条讨论：家长讲述班级内由班主任引导不当引发的排挤/霸凌经历，版友集中探讨家校维权、留证沟通与保护孩子心理安全的做法。",
+          "en": "65 replies: A parent recounts a classroom exclusion/bullying situation mishandled by a homeroom teacher, drawing advice on documentation, school escalation, and supporting the child."
+        }
+      },
+      {
+        "title": {
+          "zh": "初一这个程度，还有必要投入吗？",
+          "en": "At this 7th-grade level, is it still worth investing heavily?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603805",
+        "author": "wangyincnpe",
+        "postedAt": "2026-12-18",
+        "lastReplyAt": "2026-12-21",
+        "replies": 39,
+        "summary": {
+          "zh": "39 条讨论：围绕初一阶段孩子当前的学业表现，家长与版友权衡继续追加课外投入的性价比、学习习惯培养与中长期升学规划。",
+          "en": "39 replies: Parents weigh the ROI of extra tutoring vs. building study habits and long-term planning based on a 7th grader's current academic standing."
+        }
+      },
+      {
+        "title": {
+          "zh": "那些从小富养女的，又没能力给孩子托底的家庭",
+          "en": "Families who spoil daughters early without a financial safety net"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603469",
+        "author": "wjhtingery",
+        "postedAt": "2026-12-16",
+        "lastReplyAt": "2026-12-18",
+        "replies": 33,
+        "summary": {
+          "zh": "33 条讨论：探讨「富养」究竟重在物质满足还是眼界与独立能力培养，以及家庭消费观与孩子抗挫折教育之间的平衡。",
+          "en": "33 replies: Debates whether 'raising a daughter richly' means material indulgence or cultivating perspective, independence, and resilience."
+        }
+      },
+      {
+        "title": {
+          "zh": "低年级小孩适合看历史吗",
+          "en": "Is history reading suitable for lower-grade elementary kids?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603657",
+        "author": "climaxhell",
+        "postedAt": "2026-12-17",
+        "lastReplyAt": "2026-12-22 03:01",
+        "replies": 26,
+        "summary": {
+          "zh": "26 条讨论：针对小学低年级儿童是否适合历史启蒙展开交流，多位家长推荐从绘本、故事化读物和音频入手激发兴趣。",
+          "en": "26 replies: Parents share views on introducing history to lower-elementary children, recommending story-driven picture books and audio to spark interest."
+        }
+      },
+      {
+        "title": {
+          "zh": "初一孩子一个月多少零花钱合适？",
+          "en": "How much monthly allowance is appropriate for a 7th grader?"
+        },
+        "url": "https://www.newsmth.net/nForum/article/ChildEducation/2603987",
+        "author": "mariaxu",
+        "postedAt": "2026-12-21",
+        "lastReplyAt": "2026-12-22 06:44",
+        "replies": 21,
+        "summary": {
+          "zh": "21 条热议：家长们对照不同城市消费水平和校内用餐情况分享初一学生的月度零花钱区间，并讨论记账与财商引导。",
+          "en": "21 replies: Parents compare monthly allowance ranges for 7th graders based on local costs and school meals, plus tips on budgeting and financial literacy."
+        }
+      }
+    ]
+  },
+  "todos": [
+    {
+      "text": {
+        "zh": "周二工作重心聚焦服务端项目管理、阶段述职材料筹备及团队绩效收尾工作，同步推进多轮交互与端点策略相关方案；学习方面安排安全架构课程、最新技术文章阅读、通识思考工具学习与智能体工具链研究。",
+        "en": "Tuesday focus: backend project management, review-doc preparation, team performance wrap-up, and advancing multi-turn interaction/endpoint strategies—alongside security architecture study, technical reading, general-thinking tools, and agent tooling research."
+      },
+      "priority": "high"
+    }
+  ]
+}
